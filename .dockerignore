@@ -1,0 +1,19 @@
+node_modules
+dist
+dist-ssr
+.git
+.gitignore
+.vscode
+.idea
+.kiro
+*.log
+npm-debug.log*
+
+
+# Container files themselves
+Dockerfile
+.dockerignore
+
+build.out
+tsc.out
+vitest.out

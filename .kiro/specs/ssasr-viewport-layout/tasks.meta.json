@@ -1,0 +1,826 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Create the layout module `src/layout/`": [
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407081273
+      },
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407097216
+      },
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407154626
+      }
+    ],
+    "1.2 Unit tests for the layout module": [
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407081408
+      },
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407161448
+      },
+      {
+        "executionId": "b69b3298-d2da-4fc9-9e51-6036de801fbb",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407237384
+      },
+      {
+        "executionId": "b69b3298-d2da-4fc9-9e51-6036de801fbb",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407284206
+      }
+    ],
+    "1.3 Add `sx` to the main-app components": [
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407081509
+      },
+      {
+        "executionId": "b69b3298-d2da-4fc9-9e51-6036de801fbb",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407289885
+      },
+      {
+        "executionId": "b69b3298-d2da-4fc9-9e51-6036de801fbb",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407476813
+      }
+    ],
+    "1.4 Add `sx` to the BioPhoton components": [
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407081605
+      },
+      {
+        "executionId": "b69b3298-d2da-4fc9-9e51-6036de801fbb",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407483485
+      },
+      {
+        "executionId": "b69b3298-d2da-4fc9-9e51-6036de801fbb",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407632683
+      }
+    ],
+    "1.5 Pass-through test for all components": [
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407081713
+      },
+      {
+        "executionId": "b69b3298-d2da-4fc9-9e51-6036de801fbb",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407638230
+      },
+      {
+        "executionId": "b69b3298-d2da-4fc9-9e51-6036de801fbb",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407803589
+      }
+    ],
+    "1.6 Checkpoint - Foundations": [
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407081802
+      },
+      {
+        "executionId": "b69b3298-d2da-4fc9-9e51-6036de801fbb",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407809224
+      },
+      {
+        "executionId": "b69b3298-d2da-4fc9-9e51-6036de801fbb",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407883522
+      }
+    ],
+    "2.1 Rebuild the frame in `src/components/PageLayout.tsx`": [
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407081885
+      },
+      {
+        "executionId": "b69b3298-d2da-4fc9-9e51-6036de801fbb",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407889383
+      },
+      {
+        "executionId": "b69b3298-d2da-4fc9-9e51-6036de801fbb",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407977282
+      }
+    ],
+    "2.2 Keep the sticky header inside the Stage in `src/components/SiteHeader.tsx`": [
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407081975
+      },
+      {
+        "executionId": "b69b3298-d2da-4fc9-9e51-6036de801fbb",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407981184
+      },
+      {
+        "executionId": "b69b3298-d2da-4fc9-9e51-6036de801fbb",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797408068715
+      }
+    ],
+    "2.3 Move `BackToTop` into the Stage": [
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407082072
+      },
+      {
+        "executionId": "b69b3298-d2da-4fc9-9e51-6036de801fbb",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797408074443
+      },
+      {
+        "executionId": "b69b3298-d2da-4fc9-9e51-6036de801fbb",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797408191248
+      }
+    ],
+    "2.4 Update `LayoutComponents.test.tsx` and header/back-to-top tests": [
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407082148
+      },
+      {
+        "executionId": "b69b3298-d2da-4fc9-9e51-6036de801fbb",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797408196785
+      },
+      {
+        "executionId": "b69b3298-d2da-4fc9-9e51-6036de801fbb",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797408350020
+      }
+    ],
+    "2.5 Checkpoint - Stage": [
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407082218
+      },
+      {
+        "executionId": "b69b3298-d2da-4fc9-9e51-6036de801fbb",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797408355446
+      },
+      {
+        "executionId": "b69b3298-d2da-4fc9-9e51-6036de801fbb",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797408950156
+      }
+    ],
+    "3.1 Rework the header rows in `src/components/SiteHeader.tsx`": [
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407082302
+      },
+      {
+        "executionId": "b69b3298-d2da-4fc9-9e51-6036de801fbb",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797408956159
+      },
+      {
+        "executionId": "b69b3298-d2da-4fc9-9e51-6036de801fbb",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797409057186
+      }
+    ],
+    "3.2 Rework the footer in `src/components/SiteFooter.tsx`": [
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407082413
+      },
+      {
+        "executionId": "b69b3298-d2da-4fc9-9e51-6036de801fbb",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797409063052
+      },
+      {
+        "executionId": "b69b3298-d2da-4fc9-9e51-6036de801fbb",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797409223889
+      }
+    ],
+    "3.3 Update header and footer tests": [
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407082487
+      },
+      {
+        "executionId": "b69b3298-d2da-4fc9-9e51-6036de801fbb",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797409229752
+      },
+      {
+        "executionId": "b69b3298-d2da-4fc9-9e51-6036de801fbb",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797409304588
+      }
+    ],
+    "3.4 Checkpoint - Budgets": [
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407082563
+      },
+      {
+        "executionId": "b69b3298-d2da-4fc9-9e51-6036de801fbb",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797409311189
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797412478613
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797412960614
+      }
+    ],
+    "4.1 Create `src/components/PageContainer.tsx`": [
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407082680
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797412966449
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797413061294
+      }
+    ],
+    "4.2 Switch the main pages and shared parts to `PageContainer`": [
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407082753
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797413067200
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797413180122
+      }
+    ],
+    "4.3 Add column support to `ContentSection`": [
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407082837
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797413186212
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797413403024
+      }
+    ],
+    "4.4 Add a responsive `columns` prop to `ImageGallery`": [
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407082922
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797413408865
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797413506890
+      }
+    ],
+    "4.5 Switch BioPhoton `PageShell` to `PageContainer`": [
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407083008
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797413513193
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797413647607
+      }
+    ],
+    "4.6 Apply two-column text to the text pages": [
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407083117
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797413654276
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797413848274
+      }
+    ],
+    "4.7 Checkpoint - Content width": [
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407083205
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797413855328
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797415623555
+      }
+    ],
+    "5.1 Restructure the main Home page `src/pages/HomePage.tsx`": [
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407083282
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797415629054
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797416160790
+      }
+    ],
+    "5.2 Restructure `GalleryPage`": [
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407083370
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797416166564
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797416710819
+      }
+    ],
+    "5.3 Restructure `CurrentResearchPage` and `BiophotonLabSetupPage`": [
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407083446
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797416716597
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797416991525
+      }
+    ],
+    "5.4 Restructure the BioPhoton home `BiophotonHomePage`": [
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407083524
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797416997898
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797417143120
+      }
+    ],
+    "5.5 Restructure `TechnologyUPE`": [
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407083605
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797417149063
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797417344819
+      }
+    ],
+    "5.6 Apply grids to the mid-length BioPhoton pages": [
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407083682
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797417350640
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797417510324
+      }
+    ],
+    "5.7 Paginate or fold very long lists": [
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407083755
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797417516262
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797417708777
+      }
+    ],
+    "5.8 Update page tests": [
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407083838
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797417714860
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797417875007
+      }
+    ],
+    "5.9 Checkpoint - Extended pages": [
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407083910
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797417882588
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797418771265
+      }
+    ],
+    "6.1 Add tap-target overrides to `src/theme/theme.ts`": [
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407083979
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797418776940
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797418872433
+      }
+    ],
+    "6.2 Find and fix the horizontal overflow at 375px": [
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407084088
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797418877473
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797419649342
+      }
+    ],
+    "6.3 Check text size and image scaling on small screens": [
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407084189
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797419655106
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797419978558
+      }
+    ],
+    "6.4 Checkpoint - Small screens": [
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407084293
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797419986368
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797420283726
+      }
+    ],
+    "7.1 Create `scripts/layout-inventory.json`": [
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407084388
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797420290792
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797420430822
+      }
+    ],
+    "7.2 Add `--assert` mode to `scripts/layout-check.mjs`": [
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407084488
+      },
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797420438722
+      },
+      {
+        "executionId": "5cd5da17-b799-4435-a4fc-c429be36610f",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797422388162
+      },
+      {
+        "executionId": "5cd5da17-b799-4435-a4fc-c429be36610f",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797422851764
+      }
+    ],
+    "7.3 Add `--serve` mode and the npm script": [
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407084607
+      },
+      {
+        "executionId": "5cd5da17-b799-4435-a4fc-c429be36610f",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797422857963
+      },
+      {
+        "executionId": "5cd5da17-b799-4435-a4fc-c429be36610f",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797423124498
+      }
+    ],
+    "7.4 Document the check in `README.md`": [
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407084692
+      },
+      {
+        "executionId": "5cd5da17-b799-4435-a4fc-c429be36610f",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797423130638
+      },
+      {
+        "executionId": "5cd5da17-b799-4435-a4fc-c429be36610f",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797423176460
+      }
+    ],
+    "8.1 Run the full layout check": [
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407084791
+      },
+      {
+        "executionId": "5cd5da17-b799-4435-a4fc-c429be36610f",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797423182958
+      },
+      {
+        "executionId": "5cd5da17-b799-4435-a4fc-c429be36610f",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797423541532
+      }
+    ],
+    "8.2 Complete the Page Layout Inventory": [
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407084909
+      },
+      {
+        "executionId": "5cd5da17-b799-4435-a4fc-c429be36610f",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797423548118
+      },
+      {
+        "executionId": "5cd5da17-b799-4435-a4fc-c429be36610f",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797423630457
+      }
+    ],
+    "8.3 Reconcile remaining tests": [
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407085015
+      },
+      {
+        "executionId": "5cd5da17-b799-4435-a4fc-c429be36610f",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797423636635
+      },
+      {
+        "executionId": "5cd5da17-b799-4435-a4fc-c429be36610f",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797423748794
+      }
+    ],
+    "8.4 Final checkpoint": [
+      {
+        "executionId": "4a359b16-5d52-48f7-b1a0-b8c253c3944a",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407085119
+      },
+      {
+        "executionId": "5cd5da17-b799-4435-a4fc-c429be36610f",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797423755158
+      },
+      {
+        "executionId": "5cd5da17-b799-4435-a4fc-c429be36610f",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797424156260
+      }
+    ],
+    "1. Foundations (no visual change)": [
+      {
+        "executionId": "b69b3298-d2da-4fc9-9e51-6036de801fbb",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797407883645
+      }
+    ],
+    "2. Stage and Backdrop": [
+      {
+        "executionId": "b69b3298-d2da-4fc9-9e51-6036de801fbb",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797408950282
+      }
+    ],
+    "3. Header and footer compaction": [
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797412960725
+      }
+    ],
+    "4. Content width and shared page container": [
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797415623680
+      }
+    ],
+    "5. Extended pages": [
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797418771368
+      }
+    ],
+    "6. Smaller screens": [
+      {
+        "executionId": "60e29ad8-773d-42d0-9232-58097a114d19",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797420283891
+      }
+    ],
+    "7. Layout check tooling": [
+      {
+        "executionId": "5cd5da17-b799-4435-a4fc-c429be36610f",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797423176564
+      }
+    ],
+    "8. Verification and inventory": [
+      {
+        "executionId": "5cd5da17-b799-4435-a4fc-c429be36610f",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797424156363
+      }
+    ],
+    "9.1 Reduce heading and section text, increase content text": [
+      {
+        "executionId": "7bd4f86e-96e6-4b77-b40d-2a499aa41a1d",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797424511250
+      },
+      {
+        "executionId": "7bd4f86e-96e6-4b77-b40d-2a499aa41a1d",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797425997256
+      }
+    ],
+    "9. Typography adjustment (user feedback)": [
+      {
+        "executionId": "7bd4f86e-96e6-4b77-b40d-2a499aa41a1d",
+        "chatSessionId": "sess_f8fc5247-49ee-4e2d-b34e-88a1cd0cf086",
+        "timestamp": 1797425997480
+      }
+    ]
+  }
+}

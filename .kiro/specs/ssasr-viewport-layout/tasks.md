@@ -1,0 +1,216 @@
+# Implementation Plan: SSASR Viewport Layout (1920 x 1080)
+
+## Overview
+
+Give every page of the unified site a 1920 x 1080 Stage, a compact header and footer, wider multi-column content, `sx` pass-through on reusable components, and a browser-based layout check. The design is in `design.md` and the requirements in `requirements.md` in this folder. Implementation language is TypeScript (React 18, MUI v5, Vitest). Work proceeds in the design's rollout order: foundations, Stage, header and footer, content width, extended pages, small screens, verification.
+
+Conventions for every task:
+
+- Any `npm install` must run with `NODE_OPTIONS=--use-system-ca` (PowerShell: `$env:NODE_OPTIONS="--use-system-ca"; npm install ...`). Do not disable certificate checking.
+- Size-dependent styling uses MUI (`theme.breakpoints.up/down/between`, responsive `sx` values, `useMediaQuery`). Do not change the default MUI breakpoint values. Write a custom style only where MUI has none, and define it once in `src/layout/`.
+- New colors, shadows, and radii come from `theme.palette`, `theme.shadows`, `theme.shape`. Add no new hard-coded hex colors.
+- Layout numbers (1920, 1080, budgets) are read from `LAYOUT` in `src/layout/tokens.ts`. Do not repeat them elsewhere.
+- Content, routes, headings, and text do not change (Requirement 9.1). Existing tests that fail only because of an intended markup or style change are updated in place to assert the new structure, and the change is noted in the task's commit message. Tests are never deleted to make the suite pass.
+- Run `npx tsc --noEmit` and `npm test` at the end of each numbered group. Do not start the next group while either fails.
+- Do not modify anything under the other specs in `.kiro/specs`, except where a task names it.
+- Measure with the layout check (`scripts/layout-check.mjs`), which needs a build and `vite preview` running on port 4173 until task 7 adds `--serve`. The baseline is `baseline-layout.json` in this folder.
+
+## Tasks
+
+- [x] 1. Foundations (no visual change)
+  - [x] 1.1 Create the layout module `src/layout/`
+    - `tokens.ts`: export `LAYOUT = { stageWidth: 1920, stageHeight: 1080, headerBudget: 140, titleBudget: 100, footerBudget: 120, extendedMaxHeight: 2160 } as const`
+    - `types.ts`: export `interface WithSx { sx?: SxProps<Theme> }`
+    - `sx.ts`: export `mergeSx(base, extra?)` returning `[base, ...(Array.isArray(extra) ? extra : [extra])]`, plus `backdropSx`, `stageSx`, and `contentSx` as defined in the design
+    - `index.ts`: re-export the module
+    - _Requirements: 2.8, 6.4, 7.1, 7.2_
+  - [x] 1.2 Unit tests for the layout module
+    - `src/layout/sx.test.ts`: `mergeSx` returns the base style when `sx` is omitted; a passed style overrides the same key in the base; array and object `sx` values both work
+    - `src/layout/tokens.test.ts`: token values, `stageSx.maxWidth` is 1920, `stageSx.minHeight` is `min(100vh, 1080px)`, `contentSx.maxWidth` is 1920
+    - _Requirements: 10.6_
+  - [x] 1.3 Add `sx` to the main-app components
+    - Add `WithSx` to the props of `PageTitle`, `SectionTitle`, `ContentSection`, `SiteHeader`, `SiteFooter`, `ImageGallery`, `HeroCarousel`, `DataTable`, `NewsCard`, `Quotation`, `ContactDetails`, `FeedbackForm`, `VideoPlayer`, and `BackToTop`
+    - Apply `mergeSx(existingRootStyles, sx)` to each root element; omitting `sx` must give the same DOM and styles as before
+    - _Requirements: 7.1, 7.2, 7.3, 7.5, 7.6_
+  - [x] 1.4 Add `sx` to the BioPhoton components
+    - Same change for `PageShell`, `SectionHeading`, `CtaButton`, `EvidenceMaturityLabel`, `BiophotonNewsCard`, `ResearchCard`, `ResearcherCard`, `PublicationCard`, and `EmblaCarousel`
+    - _Requirements: 7.1, 7.2, 7.3, 7.5, 7.6_
+  - [x] 1.5 Pass-through test for all components
+    - `src/components/sx.passthrough.test.tsx`: one parameterised test that renders each component from 1.3 and 1.4 with a distinctive `sx` (for example `{ outline: '3px solid red' }`) and asserts the style reaches the root element, and that rendering without `sx` yields the same HTML as before
+    - Components must still not import from `src/data` (the existing layer tests cover this)
+    - _Requirements: 7.5, 7.6, 10.6_
+  - [x] 1.6 Checkpoint - Foundations
+    - `npx tsc --noEmit` and `npm test` pass with no visual change
+    - _Requirements: 9.3, 9.4_
+
+- [x] 2. Stage and Backdrop
+  - [x] 2.1 Rebuild the frame in `src/components/PageLayout.tsx`
+    - Render the Backdrop box (`backdropSx`) containing the Stage box (`stageSx`, with `data-stage`); header, main, footer inside the Stage in that order
+    - Remove the `maxWidth: 1440px` and `px: '15px'` on the main area; the Stage supplies the width
+    - Footer sits at the bottom of the Stage on short pages (`mt: 'auto'`)
+    - Backdrop uses `grey.300`; Stage uses `background.paper` and a `boxShadow` at `theme.breakpoints.up(LAYOUT.stageWidth)`
+    - Keep the error boundary, the scroll threshold logic, and `Outlet`
+    - _Requirements: 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7, 6.3, 8.4, 8.5_
+  - [x] 2.2 Keep the sticky header inside the Stage in `src/components/SiteHeader.tsx`
+    - When sticky, use `position: fixed; left: 0; right: 0; mx: 'auto'; width: '100%'; maxWidth: LAYOUT.stageWidth` (no transform); keep the placeholder `minHeight` so the page does not jump
+    - _Requirements: 8.3, 8.4_
+  - [x] 2.3 Move `BackToTop` into the Stage
+    - Render it after the footer inside a wrapper with `position: sticky; bottom: 0; height: 0; display: flex; justifyContent: flex-end; pr: 2.5`; the button sits above the wrapper's bottom edge at 20px
+    - _Requirements: 8.6_
+  - [x] 2.4 Update `LayoutComponents.test.tsx` and header/back-to-top tests
+    - Assert the Stage has `data-stage`, contains header, main, and footer in order, and contains the back-to-top control
+    - Update tests that assert the old `fixed` header offsets or the footer position
+    - _Requirements: 9.3, 10.6_
+  - [x] 2.5 Checkpoint - Stage
+    - Run tests and type check. Build, start `vite preview`, and run `node scripts/layout-check.mjs --viewports 1920x1080,2560x1440,3440x1440`
+    - Confirm at 2560 and 3440 wide: Stage width is 1920, left and right space are equal (within 1px), body background is not white
+    - _Requirements: 2.1, 2.2, 2.3, 10.3_
+
+- [x] 3. Header and footer compaction
+  - [x] 3.1 Rework the header rows in `src/components/SiteHeader.tsx`
+    - At `xl` (1536px) and above: one row, logo left (`maxHeight: 80`), navigation right, row `py: 1.5`, nav links `p: '12px'`
+    - From 1024px to 1535px: two rows with logo `maxHeight: 64` and `pt: 1.5`
+    - Below 1024px: existing drawer; logo `maxHeight: { xs: 44, sm: 56 }`; toggler `size="large"`
+    - Keep the sticky behaviour, the dropdown and nested BioPhoton menus, the current-item marking, and `HEADER_COLLAPSE_QUERY`
+    - _Requirements: 3.1, 5.6, 5.8, 8.1, 8.2_
+  - [x] 3.2 Rework the footer in `src/components/SiteFooter.tsx`
+    - Three columns on one row at `lg` and above: contact (`lg=4`), related sites in 3 list columns (`lg=5`), copyright right-aligned (`lg=3`); `py: 2`; remove `mt: 4`
+    - Stack in the order contact, related sites, copyright below `lg`
+    - Use `PageContainer` once task 4.1 exists; until then `Container maxWidth={false}`
+    - Keep the `contact` and `relatedSites` props and the link behaviour
+    - _Requirements: 3.1, 3.7, 8.4_
+  - [x] 3.3 Update header and footer tests
+    - Update `SiteHeader.test.tsx`, `SiteHeader.property.test.tsx`, `SiteFooter.property.test.tsx` only where they assert the changed rows, padding, or list widths; keep every behavioural assertion
+    - _Requirements: 9.3_
+  - [x] 3.4 Checkpoint - Budgets
+    - Run the layout check at 1920x1080 and confirm header at most 140px and footer at most 120px; at 375x667 header at most 25% of the viewport height; at 667x375 at most 20%
+    - Record the measured values in the design's baseline table
+    - _Requirements: 3.1, 5.6, 5.8, 10.2_
+
+- [x] 4. Content width and shared page container
+  - [x] 4.1 Create `src/components/PageContainer.tsx`
+    - `Container maxWidth={false}` with `mergeSx(contentSx, sx)`, where `contentSx = { maxWidth: LAYOUT.stageWidth, px: { xs: 2, md: 4, xl: 10 } }`; accepts `WithSx`
+    - Unit test that it renders a container and applies a passed `sx`
+    - _Requirements: 3.4, 6.1, 7.1_
+  - [x] 4.2 Switch the main pages and shared parts to `PageContainer`
+    - Replace `Container maxWidth="lg"` in `AboutPage`, `ContactPage`, `CurrentResearchPage`, `GalleryPage`, `MembersPage`, `NotFoundPage`, `PublicationsPage`, `ResearchProjectsPage`, `ResearchTeamPage`, `PageTitle`, and `SiteFooter`
+    - Replace the `INNER_MAX_WIDTH` 1140 containers in `HomePage` (the Home restructure follows in task 5.1)
+    - _Requirements: 3.4_
+  - [x] 4.3 Add column support to `ContentSection`
+    - New optional prop `columns?: { xs?: number; sm?: number; md?: number; lg?: number; xl?: number }` (default `{ xs: 1 }`), applied as `columnCount` with `columnGap: 5`
+    - Remove the fixed `maxWidth: 1140`; single-column blocks use `maxWidth: '100ch'`; paragraphs get `breakInside: 'avoid'` where it keeps short paragraphs whole
+    - Update `ContentSection` tests for the new default structure
+    - _Requirements: 3.4, 3.5, 6.4_
+  - [x] 4.4 Add a responsive `columns` prop to `ImageGallery`
+    - Optional `columns` (responsive object); tile width `calc(100% / n - gap)` per breakpoint; default reproduces the current 30% tiles and single column at 650px
+    - Update `ImageGallery` tests only where they assert the fixed 30% width
+    - _Requirements: 4.2, 6.1_
+  - [x] 4.5 Switch BioPhoton `PageShell` to `PageContainer`
+    - Default `maxWidth` becomes `false`; the title bar and content use `PageContainer`; keep the `maxWidth` prop for pages that pass one
+    - Update the `PageShell` property test (it passes `maxWidth` values)
+    - _Requirements: 3.4, 3.5_
+  - [x] 4.6 Apply two-column text to the text pages
+    - Set `columns={{ xs: 1, lg: 2 }}` on the long text blocks of `AboutPage`, `MembersPage`, `ResearchTeamPage`, `ContactPage`, `CurrentResearchPage`, `BiophotonLabSetupPage`, `PlantElectrophysiologyPage`, and `PolyhousePage`
+    - Lay out lists of people in `Grid` at `md` and above (`xs={12} md={6} xl={4}` as the data volume requires) and put the contact details and feedback form side by side (`md={5}` and `md={7}`)
+    - Pass these styles through `sx` and component props rather than wrapper `Box` elements
+    - _Requirements: 3.4, 3.5, 4.3, 7.4_
+  - [x] 4.7 Checkpoint - Content width
+    - Run tests, type check, and the layout check at 1920x1080; list pages still over their inventory class; reclassify only with a recorded reason
+    - _Requirements: 1.4, 3.2, 10.2_
+
+- [x] 5. Extended pages
+  - [x] 5.1 Restructure the main Home page `src/pages/HomePage.tsx`
+    - Row 1: hero (carousel `maxHeight` adjusted so header, hero, and the next heading are visible at 1920x1080)
+    - Row 2: welcome text (`md={8}`) and image (`md={4}`)
+    - Row 3: quotations
+    - Row 4: News and Events (`lg={7}`) beside the photo teaser and the video (`lg={5}`)
+    - Row 5: the research-links band
+    - Update `HeroCarousel` `maxHeight` to a responsive value derived from `LAYOUT`
+    - Keep `data-testid` attributes (`news-item`, `research-links`) and the existing headings
+    - Target about 2100px at 1920x1080
+    - _Requirements: 3.3, 3.6, 4.1, 4.3_
+  - [x] 5.2 Restructure `GalleryPage`
+    - Tile columns `{ xs: 1, sm: 2, md: 3, xl: 4 }` through the `columns` prop; videos in a grid; target about 1700px
+    - _Requirements: 4.1, 4.2_
+  - [x] 5.3 Restructure `CurrentResearchPage` and `BiophotonLabSetupPage`
+    - Two-column text, images in a `Grid` row, link cards in a row; target about 1900px each
+    - _Requirements: 4.1_
+  - [x] 5.4 Restructure the BioPhoton home `BiophotonHomePage`
+    - Hero keeps its content; carousel `slideBasis` smaller at `xl` so one slide is about 360px tall
+    - Research pillars: `xs={12} sm={6} md={4} xl={2}` (one row at `xl`)
+    - Featured research and facility cards side by side at `lg` (`lg={6}` each)
+    - Funding tiers: `xs={12} sm={6} md={4} xl` (equal share, one row at `xl`)
+    - Keep copyright gating (only cleared images render) and all CTA links
+    - Target about 2100px
+    - _Requirements: 3.3, 3.6, 4.1_
+  - [x] 5.5 Restructure `TechnologyUPE`
+    - Infographic (`maxHeight: 640`, `objectFit: contain`) beside the text cards at `md` (`md={6}` each); target about 1500px
+    - _Requirements: 4.1_
+  - [x] 5.6 Apply grids to the mid-length BioPhoton pages
+    - Card lists `xs={12} sm={6} lg={4}` for `ResearchAreas`, `ResearchersResearchScholars`, `FundResearchFundingOpportunities`, `NewsAndEventsAnnouncements`, and `CollaborateAcademic`
+    - Text beside photo grid at `md` for `FacilityUPE`, `FacilitiesImaging`, `FacilitiesMolecularBiology`
+    - Publication card beside images for `FeaturedResearch`
+    - Other BioPhoton pages need no change beyond the header, footer, and width changes; confirm from the measurement
+    - _Requirements: 4.1, 4.3, 6.1_
+  - [x] 5.7 Paginate or fold very long lists
+    - If a list page still exceeds 2160px after the grid change, add MUI `Pagination` or a "Show more" button and record the case as an exception in the inventory
+    - _Requirements: 4.1, 4.4_
+  - [x] 5.8 Update page tests
+    - Update `pageHeadings.test.tsx`, `GalleryPage.property.test.tsx`, and any Home page assertions that check structure; keep every heading and `data-testid` assertion
+    - _Requirements: 9.1, 9.3_
+  - [x] 5.9 Checkpoint - Extended pages
+    - Run tests, type check, and the layout check at 1920x1080; every Extended page is at most 2160px or recorded as an exception
+    - _Requirements: 4.1, 10.2_
+
+- [x] 6. Smaller screens
+  - [x] 6.1 Add tap-target overrides to `src/theme/theme.ts`
+    - `MuiButtonBase` and `MuiIconButton` style overrides with `[theme.breakpoints.down('md')]: { minHeight: 44, minWidth: 44 }`; leave the breakpoint values and every other theme value unchanged
+    - Update `theme.test.ts` to assert the override and that default breakpoints are unchanged
+    - _Requirements: 5.4, 6.3_
+  - [x] 6.2 Find and fix the horizontal overflow at 375px
+    - Use the layout check at 375x667 to identify the element that makes `/` (499px) and `/plant-electrophysiology` (388px) wider than the viewport; fix it at the source (for example image `maxWidth: '100%'`, table `overflowX`, long word wrapping)
+    - Do not use `overflowX: 'clip'` on the Stage
+    - _Requirements: 5.2, 5.7_
+  - [x] 6.3 Check text size and image scaling on small screens
+    - Confirm body text is at least 14px at 375 and 768 wide; images have `maxWidth: '100%'` and `height: 'auto'`; add the two missing cases (`ContentSection img`, the welcome image)
+    - _Requirements: 5.4, 5.5, 5.7_
+  - [x] 6.4 Checkpoint - Small screens
+    - Run the layout check at 1366x768, 1024x768, 768x1024, 375x667; zero horizontal overflow on every route
+    - _Requirements: 5.1, 5.2, 10.4_
+
+- [x] 7. Layout check tooling
+  - [x] 7.1 Create `scripts/layout-inventory.json`
+    - Map every route to its class (`C` or `E`), plus an optional `exception` note; generate it from the design's inventory table
+    - _Requirements: 1.1, 1.2, 1.3_
+  - [x] 7.2 Add `--assert` mode to `scripts/layout-check.mjs`
+    - Enforce: at 1920x1080 Compact routes at most 1080px and Extended routes at most 2160px (or the recorded exception); at 2560x1440 and 3440x1440 Stage width 1920, equal side space (within 1px), body background not `rgb(255, 255, 255)`; at every viewport no horizontal overflow; at 1920x1080 header at most 140px, title bar at most 100px, footer at most 120px
+    - Exit with code 1 and a readable list of failures
+    - _Requirements: 10.1, 10.2, 10.3, 10.4_
+  - [x] 7.3 Add `--serve` mode and the npm script
+    - `--serve` starts `vite preview` on port 4173, waits for it, and stops it at the end; add `"layout:check": "node scripts/layout-check.mjs --serve --assert"` to `package.json`
+    - Write `layout-report.json` (already in `.gitignore`) and print a table of measured heights per route and viewport
+    - _Requirements: 10.1, 10.5_
+  - [x] 7.4 Document the check in `README.md`
+    - Steps: `npm run build`, `npm run layout:check`; the need for Chrome; the `NODE_OPTIONS=--use-system-ca` install note
+    - _Requirements: 10.1_
+
+- [x] 8. Verification and inventory
+  - [x] 8.1 Run the full layout check
+    - `npm run build`, then `npm run layout:check` over all 65 routes and 7 viewports; fix any failure at its source and re-run
+    - _Requirements: 10.2, 10.3, 10.4, 10.7_
+  - [x] 8.2 Complete the Page Layout Inventory
+    - Add the measured "after" height to every row of the inventory table in `design.md`; reclassify any page that could not meet its class, with the reason
+    - _Requirements: 1.1, 1.2, 1.4_
+  - [x] 8.3 Reconcile remaining tests
+    - Update any remaining test that asserts markup or styles this feature intentionally changed; list each such change in the design's Risks table
+    - _Requirements: 9.3_
+  - [x] 8.4 Final checkpoint
+    - `npx tsc --noEmit`, `npm test`, `npm run build`, and `npm run layout:check` all pass; all routes, redirects, headings, and text content are unchanged; accessibility behaviour is unchanged (heading order, `aria-current`, image `alt`, focus outlines)
+    - _Requirements: 9.1, 9.3, 9.4, 9.5, 10.7_
+
+- [x] 9. Typography adjustment (user feedback)
+  - [x] 9.1 Reduce heading and section text, increase content text
+    - Theme `src/theme/theme.ts`: set responsive h1-h6 sizes smaller (h1 ~2.5rem, h2 ~2rem, h3 ~1.6rem, h4 ~1.35rem, h5 ~1.15rem, h6 ~1rem; a little smaller on `xs`); set `body1` to ~1.0625rem and `body2` to ~0.9375rem with line-height ~1.6; update the body baseline in `MuiCssBaseline`
+    - Update hard-coded heading and section-title sizes (HomePage welcome h1, `SectionTitle`, `PageTitle`, `ContentSection` heading, `SectionHeading`, `BiophotonHomePage`) to match the smaller scale; raise hard-coded body-copy sizes; keep captions, breadcrumbs and labels at 13px or above
+    - Re-run `npx tsc --noEmit`, `npm test`, `npm run build`, `npm run layout:check`; fix any height-budget failure with minimal spacing or column changes; update `theme.test.ts` if it asserts old values
+    - _Requirements: 3.1, 5.2, 9.3, 10.7_

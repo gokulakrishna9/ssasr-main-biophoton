@@ -1,0 +1,9991 @@
+[
+  {
+    "route": "/",
+    "viewport": "1920x1080",
+    "docHeight": 2990,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 2770,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 1117,
+      "height": 208
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/about",
+    "viewport": "1920x1080",
+    "docHeight": 1664,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1443,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/members",
+    "viewport": "1920x1080",
+    "docHeight": 1454,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1233,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/research-projects",
+    "viewport": "1920x1080",
+    "docHeight": 1181,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 961,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/research-team",
+    "viewport": "1920x1080",
+    "docHeight": 1647,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1426,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/publications",
+    "viewport": "1920x1080",
+    "docHeight": 1080,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 860,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/current-research",
+    "viewport": "1920x1080",
+    "docHeight": 2429,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 2209,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton-lab-setup",
+    "viewport": "1920x1080",
+    "docHeight": 2298,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 2078,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/plant-electrophysiology",
+    "viewport": "1920x1080",
+    "docHeight": 1080,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 860,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/polyhouse",
+    "viewport": "1920x1080",
+    "docHeight": 1080,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 860,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/gallery",
+    "viewport": "1920x1080",
+    "docHeight": 2209,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1989,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/contact",
+    "viewport": "1920x1080",
+    "docHeight": 1551,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1331,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton",
+    "viewport": "1920x1080",
+    "docHeight": 4349,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 4129,
+      "height": 221
+    },
+    "titleBar": null,
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/about/about-ssasr",
+    "viewport": "1920x1080",
+    "docHeight": 1080,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 860,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/about/vision-and-mission",
+    "viewport": "1920x1080",
+    "docHeight": 1118,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 897,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/about/history",
+    "viewport": "1920x1080",
+    "docHeight": 1305,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1085,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/about/governance",
+    "viewport": "1920x1080",
+    "docHeight": 1080,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 860,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/about/scientific-advisory",
+    "viewport": "1920x1080",
+    "docHeight": 1185,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 965,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/about/institutional-partners",
+    "viewport": "1920x1080",
+    "docHeight": 1110,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 889,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/research/research-areas",
+    "viewport": "1920x1080",
+    "docHeight": 1407,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1186,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/research/research-projects",
+    "viewport": "1920x1080",
+    "docHeight": 1223,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1002,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/research/translational-research",
+    "viewport": "1920x1080",
+    "docHeight": 1080,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 860,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/research/featured-research",
+    "viewport": "1920x1080",
+    "docHeight": 1804,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1584,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/technology/upe",
+    "viewport": "1920x1080",
+    "docHeight": 2763,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 2543,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/technology/biophotonics",
+    "viewport": "1920x1080",
+    "docHeight": 1096,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 876,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/technology/imaging",
+    "viewport": "1920x1080",
+    "docHeight": 1080,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 860,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/technology/spectroscopy",
+    "viewport": "1920x1080",
+    "docHeight": 1080,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 860,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/technology/ai-computational",
+    "viewport": "1920x1080",
+    "docHeight": 1080,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 860,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/facilities/upe-facility",
+    "viewport": "1920x1080",
+    "docHeight": 1782,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1561,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/facilities/imaging",
+    "viewport": "1920x1080",
+    "docHeight": 1569,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1349,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/facilities/spectroscopy",
+    "viewport": "1920x1080",
+    "docHeight": 1080,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 860,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/facilities/molecular-biology",
+    "viewport": "1920x1080",
+    "docHeight": 1449,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1228,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/facilities/computational",
+    "viewport": "1920x1080",
+    "docHeight": 1080,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 860,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/researchers/scientists",
+    "viewport": "1920x1080",
+    "docHeight": 1080,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 860,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/researchers/principal-investigators",
+    "viewport": "1920x1080",
+    "docHeight": 1080,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 860,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/researchers/research-scholars",
+    "viewport": "1920x1080",
+    "docHeight": 1690,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1469,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/publications/journal-articles",
+    "viewport": "1920x1080",
+    "docHeight": 1080,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 860,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/publications/reviews",
+    "viewport": "1920x1080",
+    "docHeight": 1080,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 860,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/publications/books",
+    "viewport": "1920x1080",
+    "docHeight": 1080,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 860,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/publications/patents",
+    "viewport": "1920x1080",
+    "docHeight": 1080,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 860,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/publications/reports",
+    "viewport": "1920x1080",
+    "docHeight": 1080,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 860,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/translation/technology-pipeline",
+    "viewport": "1920x1080",
+    "docHeight": 1123,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 903,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/translation/prototypes",
+    "viewport": "1920x1080",
+    "docHeight": 1080,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 860,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/translation/validation",
+    "viewport": "1920x1080",
+    "docHeight": 1080,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 860,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/translation/industry-opportunities",
+    "viewport": "1920x1080",
+    "docHeight": 1080,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 860,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/collaborate/academic",
+    "viewport": "1920x1080",
+    "docHeight": 1385,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1164,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/collaborate/industry",
+    "viewport": "1920x1080",
+    "docHeight": 1160,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 940,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/collaborate/clinical",
+    "viewport": "1920x1080",
+    "docHeight": 1080,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 860,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/collaborate/agricultural",
+    "viewport": "1920x1080",
+    "docHeight": 1080,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 860,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/collaborate/technology",
+    "viewport": "1920x1080",
+    "docHeight": 1080,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 860,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/fund-research/funding-opportunities",
+    "viewport": "1920x1080",
+    "docHeight": 1541,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1320,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/fund-research/equipment",
+    "viewport": "1920x1080",
+    "docHeight": 1150,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 929,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/fund-research/sponsor-a-researcher",
+    "viewport": "1920x1080",
+    "docHeight": 1086,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 865,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/fund-research/csr",
+    "viewport": "1920x1080",
+    "docHeight": 1106,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 885,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/fund-research/philanthropy",
+    "viewport": "1920x1080",
+    "docHeight": 1126,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 906,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/news-and-events/news",
+    "viewport": "1920x1080",
+    "docHeight": 1080,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 860,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/news-and-events/events",
+    "viewport": "1920x1080",
+    "docHeight": 1080,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 860,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/news-and-events/workshops",
+    "viewport": "1920x1080",
+    "docHeight": 1080,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 860,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/news-and-events/announcements",
+    "viewport": "1920x1080",
+    "docHeight": 1575,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1355,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/impact/research-impact",
+    "viewport": "1920x1080",
+    "docHeight": 1080,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 860,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/impact/annual-reports",
+    "viewport": "1920x1080",
+    "docHeight": 1080,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 860,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/impact/funding-reports",
+    "viewport": "1920x1080",
+    "docHeight": 1080,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 860,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/contact/general-contact",
+    "viewport": "1920x1080",
+    "docHeight": 1148,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 927,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/contact/research-collaboration",
+    "viewport": "1920x1080",
+    "docHeight": 1080,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 860,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/contact/funding-inquiry",
+    "viewport": "1920x1080",
+    "docHeight": 1080,
+    "docWidth": 1920,
+    "clientWidth": 1920,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 860,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/",
+    "viewport": "2560x1440",
+    "docHeight": 2990,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 2770,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 1117,
+      "height": 208
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/about",
+    "viewport": "2560x1440",
+    "docHeight": 1664,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1443,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/members",
+    "viewport": "2560x1440",
+    "docHeight": 1454,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1233,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/research-projects",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/research-team",
+    "viewport": "2560x1440",
+    "docHeight": 1647,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1426,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/publications",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/current-research",
+    "viewport": "2560x1440",
+    "docHeight": 2429,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 2209,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton-lab-setup",
+    "viewport": "2560x1440",
+    "docHeight": 2298,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 2078,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/plant-electrophysiology",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/polyhouse",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/gallery",
+    "viewport": "2560x1440",
+    "docHeight": 2209,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1989,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/contact",
+    "viewport": "2560x1440",
+    "docHeight": 1551,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1331,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton",
+    "viewport": "2560x1440",
+    "docHeight": 4349,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 4129,
+      "height": 221
+    },
+    "titleBar": null,
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/about/about-ssasr",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/about/vision-and-mission",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/about/history",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/about/governance",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/about/scientific-advisory",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/about/institutional-partners",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/research/research-areas",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/research/research-projects",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/research/translational-research",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/research/featured-research",
+    "viewport": "2560x1440",
+    "docHeight": 1804,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1584,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/technology/upe",
+    "viewport": "2560x1440",
+    "docHeight": 2763,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 2543,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/technology/biophotonics",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/technology/imaging",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/technology/spectroscopy",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/technology/ai-computational",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/facilities/upe-facility",
+    "viewport": "2560x1440",
+    "docHeight": 1782,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1561,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/facilities/imaging",
+    "viewport": "2560x1440",
+    "docHeight": 1569,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1349,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/facilities/spectroscopy",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/facilities/molecular-biology",
+    "viewport": "2560x1440",
+    "docHeight": 1449,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1228,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/facilities/computational",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/researchers/scientists",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/researchers/principal-investigators",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/researchers/research-scholars",
+    "viewport": "2560x1440",
+    "docHeight": 1690,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1469,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/publications/journal-articles",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/publications/reviews",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/publications/books",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/publications/patents",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/publications/reports",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/translation/technology-pipeline",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/translation/prototypes",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/translation/validation",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/translation/industry-opportunities",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/collaborate/academic",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/collaborate/industry",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/collaborate/clinical",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/collaborate/agricultural",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/collaborate/technology",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/fund-research/funding-opportunities",
+    "viewport": "2560x1440",
+    "docHeight": 1541,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1320,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/fund-research/equipment",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/fund-research/sponsor-a-researcher",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/fund-research/csr",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/fund-research/philanthropy",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/news-and-events/news",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/news-and-events/events",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/news-and-events/workshops",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/news-and-events/announcements",
+    "viewport": "2560x1440",
+    "docHeight": 1575,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1355,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/impact/research-impact",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/impact/annual-reports",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/impact/funding-reports",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/contact/general-contact",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/contact/research-collaboration",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/contact/funding-inquiry",
+    "viewport": "2560x1440",
+    "docHeight": 1440,
+    "docWidth": 2560,
+    "clientWidth": 2560,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/",
+    "viewport": "3440x1440",
+    "docHeight": 2990,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 2770,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 1117,
+      "height": 208
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/about",
+    "viewport": "3440x1440",
+    "docHeight": 1664,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1443,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/members",
+    "viewport": "3440x1440",
+    "docHeight": 1454,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1233,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/research-projects",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/research-team",
+    "viewport": "3440x1440",
+    "docHeight": 1647,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1426,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/publications",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/current-research",
+    "viewport": "3440x1440",
+    "docHeight": 2429,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 2209,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton-lab-setup",
+    "viewport": "3440x1440",
+    "docHeight": 2298,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 2078,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/plant-electrophysiology",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/polyhouse",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/gallery",
+    "viewport": "3440x1440",
+    "docHeight": 2209,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1989,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/contact",
+    "viewport": "3440x1440",
+    "docHeight": 1551,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1331,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton",
+    "viewport": "3440x1440",
+    "docHeight": 4349,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 4129,
+      "height": 221
+    },
+    "titleBar": null,
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/about/about-ssasr",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/about/vision-and-mission",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/about/history",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/about/governance",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/about/scientific-advisory",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/about/institutional-partners",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/research/research-areas",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/research/research-projects",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/research/translational-research",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/research/featured-research",
+    "viewport": "3440x1440",
+    "docHeight": 1804,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1584,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/technology/upe",
+    "viewport": "3440x1440",
+    "docHeight": 2763,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 2543,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/technology/biophotonics",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/technology/imaging",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/technology/spectroscopy",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/technology/ai-computational",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/facilities/upe-facility",
+    "viewport": "3440x1440",
+    "docHeight": 1782,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1561,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/facilities/imaging",
+    "viewport": "3440x1440",
+    "docHeight": 1569,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1349,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/facilities/spectroscopy",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/facilities/molecular-biology",
+    "viewport": "3440x1440",
+    "docHeight": 1449,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1228,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/facilities/computational",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/researchers/scientists",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/researchers/principal-investigators",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/researchers/research-scholars",
+    "viewport": "3440x1440",
+    "docHeight": 1690,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1469,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/publications/journal-articles",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/publications/reviews",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/publications/books",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/publications/patents",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/publications/reports",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/translation/technology-pipeline",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/translation/prototypes",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/translation/validation",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/translation/industry-opportunities",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/collaborate/academic",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/collaborate/industry",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/collaborate/clinical",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/collaborate/agricultural",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/collaborate/technology",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/fund-research/funding-opportunities",
+    "viewport": "3440x1440",
+    "docHeight": 1541,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1320,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/fund-research/equipment",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/fund-research/sponsor-a-researcher",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/fund-research/csr",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/fund-research/philanthropy",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/news-and-events/news",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/news-and-events/events",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/news-and-events/workshops",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/news-and-events/announcements",
+    "viewport": "3440x1440",
+    "docHeight": 1575,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1355,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/impact/research-impact",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/impact/annual-reports",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/impact/funding-reports",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/contact/general-contact",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/contact/research-collaboration",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/contact/funding-inquiry",
+    "viewport": "3440x1440",
+    "docHeight": 1440,
+    "docWidth": 3440,
+    "clientWidth": 3440,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1220,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/",
+    "viewport": "1366x768",
+    "docHeight": 2965,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 2744,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 1092,
+      "height": 208
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/about",
+    "viewport": "1366x768",
+    "docHeight": 1664,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1443,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/members",
+    "viewport": "1366x768",
+    "docHeight": 1454,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1233,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/research-projects",
+    "viewport": "1366x768",
+    "docHeight": 1181,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 961,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/research-team",
+    "viewport": "1366x768",
+    "docHeight": 1647,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1426,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/publications",
+    "viewport": "1366x768",
+    "docHeight": 873,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 620,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/current-research",
+    "viewport": "1366x768",
+    "docHeight": 2429,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 2209,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton-lab-setup",
+    "viewport": "1366x768",
+    "docHeight": 2298,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 2078,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/plant-electrophysiology",
+    "viewport": "1366x768",
+    "docHeight": 888,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 667,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/polyhouse",
+    "viewport": "1366x768",
+    "docHeight": 873,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 579,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/gallery",
+    "viewport": "1366x768",
+    "docHeight": 2209,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1989,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/contact",
+    "viewport": "1366x768",
+    "docHeight": 1551,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1331,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton",
+    "viewport": "1366x768",
+    "docHeight": 4349,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 4129,
+      "height": 221
+    },
+    "titleBar": null,
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/about/about-ssasr",
+    "viewport": "1366x768",
+    "docHeight": 1046,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 826,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/about/vision-and-mission",
+    "viewport": "1366x768",
+    "docHeight": 1118,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 897,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/about/history",
+    "viewport": "1366x768",
+    "docHeight": 1305,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1085,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/about/governance",
+    "viewport": "1366x768",
+    "docHeight": 973,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 753,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/about/scientific-advisory",
+    "viewport": "1366x768",
+    "docHeight": 1185,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 965,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/about/institutional-partners",
+    "viewport": "1366x768",
+    "docHeight": 1110,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 889,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/research/research-areas",
+    "viewport": "1366x768",
+    "docHeight": 1407,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1186,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/research/research-projects",
+    "viewport": "1366x768",
+    "docHeight": 1223,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1002,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/research/translational-research",
+    "viewport": "1366x768",
+    "docHeight": 873,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 561,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/research/featured-research",
+    "viewport": "1366x768",
+    "docHeight": 1804,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1584,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/technology/upe",
+    "viewport": "1366x768",
+    "docHeight": 2763,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 2543,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/technology/biophotonics",
+    "viewport": "1366x768",
+    "docHeight": 1096,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 876,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/technology/imaging",
+    "viewport": "1366x768",
+    "docHeight": 1080,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 860,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/technology/spectroscopy",
+    "viewport": "1366x768",
+    "docHeight": 1004,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 784,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/technology/ai-computational",
+    "viewport": "1366x768",
+    "docHeight": 873,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 626,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/facilities/upe-facility",
+    "viewport": "1366x768",
+    "docHeight": 1782,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1561,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/facilities/imaging",
+    "viewport": "1366x768",
+    "docHeight": 1569,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1349,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/facilities/spectroscopy",
+    "viewport": "1366x768",
+    "docHeight": 1007,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 787,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/facilities/molecular-biology",
+    "viewport": "1366x768",
+    "docHeight": 1449,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1228,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/facilities/computational",
+    "viewport": "1366x768",
+    "docHeight": 983,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 763,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/researchers/scientists",
+    "viewport": "1366x768",
+    "docHeight": 881,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 661,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/researchers/principal-investigators",
+    "viewport": "1366x768",
+    "docHeight": 901,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 681,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/researchers/research-scholars",
+    "viewport": "1366x768",
+    "docHeight": 1690,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1469,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/publications/journal-articles",
+    "viewport": "1366x768",
+    "docHeight": 873,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 566,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/publications/reviews",
+    "viewport": "1366x768",
+    "docHeight": 873,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 548,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/publications/books",
+    "viewport": "1366x768",
+    "docHeight": 873,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 548,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/publications/patents",
+    "viewport": "1366x768",
+    "docHeight": 873,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 573,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/publications/reports",
+    "viewport": "1366x768",
+    "docHeight": 873,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 548,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/translation/technology-pipeline",
+    "viewport": "1366x768",
+    "docHeight": 1123,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 903,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/translation/prototypes",
+    "viewport": "1366x768",
+    "docHeight": 991,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 771,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/translation/validation",
+    "viewport": "1366x768",
+    "docHeight": 1049,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 829,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/translation/industry-opportunities",
+    "viewport": "1366x768",
+    "docHeight": 988,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 767,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/collaborate/academic",
+    "viewport": "1366x768",
+    "docHeight": 1385,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1164,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/collaborate/industry",
+    "viewport": "1366x768",
+    "docHeight": 1160,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 940,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/collaborate/clinical",
+    "viewport": "1366x768",
+    "docHeight": 944,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 723,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/collaborate/agricultural",
+    "viewport": "1366x768",
+    "docHeight": 968,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 747,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/collaborate/technology",
+    "viewport": "1366x768",
+    "docHeight": 1021,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 800,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/fund-research/funding-opportunities",
+    "viewport": "1366x768",
+    "docHeight": 1541,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1320,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/fund-research/equipment",
+    "viewport": "1366x768",
+    "docHeight": 1150,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 929,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/fund-research/sponsor-a-researcher",
+    "viewport": "1366x768",
+    "docHeight": 1086,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 865,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/fund-research/csr",
+    "viewport": "1366x768",
+    "docHeight": 1106,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 885,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/fund-research/philanthropy",
+    "viewport": "1366x768",
+    "docHeight": 1126,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 906,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/news-and-events/news",
+    "viewport": "1366x768",
+    "docHeight": 1036,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 816,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/news-and-events/events",
+    "viewport": "1366x768",
+    "docHeight": 1016,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 796,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/news-and-events/workshops",
+    "viewport": "1366x768",
+    "docHeight": 873,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 548,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/news-and-events/announcements",
+    "viewport": "1366x768",
+    "docHeight": 1575,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 1355,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/impact/research-impact",
+    "viewport": "1366x768",
+    "docHeight": 1079,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 859,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/impact/annual-reports",
+    "viewport": "1366x768",
+    "docHeight": 873,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 548,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/impact/funding-reports",
+    "viewport": "1366x768",
+    "docHeight": 873,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 548,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/contact/general-contact",
+    "viewport": "1366x768",
+    "docHeight": 1148,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 927,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/contact/research-collaboration",
+    "viewport": "1366x768",
+    "docHeight": 897,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 677,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/contact/funding-inquiry",
+    "viewport": "1366x768",
+    "docHeight": 873,
+    "docWidth": 1366,
+    "clientWidth": 1366,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 172
+    },
+    "footer": {
+      "top": 653,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 172,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/",
+    "viewport": "1024x768",
+    "docHeight": 2926,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 2705,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 1035,
+      "height": 256
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/about",
+    "viewport": "1024x768",
+    "docHeight": 1764,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 1544,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/members",
+    "viewport": "1024x768",
+    "docHeight": 1470,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 1250,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/research-projects",
+    "viewport": "1024x768",
+    "docHeight": 1201,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 981,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/research-team",
+    "viewport": "1024x768",
+    "docHeight": 1619,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 1399,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/publications",
+    "viewport": "1024x768",
+    "docHeight": 833,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 612,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/current-research",
+    "viewport": "1024x768",
+    "docHeight": 2417,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 2197,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton-lab-setup",
+    "viewport": "1024x768",
+    "docHeight": 2276,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 2055,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/plant-electrophysiology",
+    "viewport": "1024x768",
+    "docHeight": 855,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 635,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/polyhouse",
+    "viewport": "1024x768",
+    "docHeight": 768,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 548,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/gallery",
+    "viewport": "1024x768",
+    "docHeight": 2196,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 1976,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/contact",
+    "viewport": "1024x768",
+    "docHeight": 1476,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 1256,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton",
+    "viewport": "1024x768",
+    "docHeight": 4176,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 3955,
+      "height": 221
+    },
+    "titleBar": null,
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/about/about-ssasr",
+    "viewport": "1024x768",
+    "docHeight": 994,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 774,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/about/vision-and-mission",
+    "viewport": "1024x768",
+    "docHeight": 1098,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 877,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/about/history",
+    "viewport": "1024x768",
+    "docHeight": 1253,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 1033,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/about/governance",
+    "viewport": "1024x768",
+    "docHeight": 941,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 721,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/about/scientific-advisory",
+    "viewport": "1024x768",
+    "docHeight": 1213,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 993,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/about/institutional-partners",
+    "viewport": "1024x768",
+    "docHeight": 1106,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 885,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/research/research-areas",
+    "viewport": "1024x768",
+    "docHeight": 1355,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 1134,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/research/research-projects",
+    "viewport": "1024x768",
+    "docHeight": 1171,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 950,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/research/translational-research",
+    "viewport": "1024x768",
+    "docHeight": 768,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 548,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/research/featured-research",
+    "viewport": "1024x768",
+    "docHeight": 1663,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 1442,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/technology/upe",
+    "viewport": "1024x768",
+    "docHeight": 2594,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 2374,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/technology/biophotonics",
+    "viewport": "1024x768",
+    "docHeight": 1044,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 824,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/technology/imaging",
+    "viewport": "1024x768",
+    "docHeight": 1100,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 880,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/technology/spectroscopy",
+    "viewport": "1024x768",
+    "docHeight": 1000,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 780,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/technology/ai-computational",
+    "viewport": "1024x768",
+    "docHeight": 794,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 574,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/facilities/upe-facility",
+    "viewport": "1024x768",
+    "docHeight": 1716,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 1496,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 112
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/facilities/imaging",
+    "viewport": "1024x768",
+    "docHeight": 1496,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 1275,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/facilities/spectroscopy",
+    "viewport": "1024x768",
+    "docHeight": 955,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 735,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/facilities/molecular-biology",
+    "viewport": "1024x768",
+    "docHeight": 1344,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 1123,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/facilities/computational",
+    "viewport": "1024x768",
+    "docHeight": 955,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 735,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/researchers/scientists",
+    "viewport": "1024x768",
+    "docHeight": 849,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 629,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/researchers/principal-investigators",
+    "viewport": "1024x768",
+    "docHeight": 869,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 649,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/researchers/research-scholars",
+    "viewport": "1024x768",
+    "docHeight": 1718,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 1497,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/publications/journal-articles",
+    "viewport": "1024x768",
+    "docHeight": 768,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 548,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/publications/reviews",
+    "viewport": "1024x768",
+    "docHeight": 768,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 548,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/publications/books",
+    "viewport": "1024x768",
+    "docHeight": 768,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 548,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/publications/patents",
+    "viewport": "1024x768",
+    "docHeight": 768,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 548,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/publications/reports",
+    "viewport": "1024x768",
+    "docHeight": 768,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 548,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/translation/technology-pipeline",
+    "viewport": "1024x768",
+    "docHeight": 1071,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 851,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/translation/prototypes",
+    "viewport": "1024x768",
+    "docHeight": 939,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 719,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/translation/validation",
+    "viewport": "1024x768",
+    "docHeight": 1021,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 801,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/translation/industry-opportunities",
+    "viewport": "1024x768",
+    "docHeight": 936,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 715,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/collaborate/academic",
+    "viewport": "1024x768",
+    "docHeight": 1276,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 1055,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/collaborate/industry",
+    "viewport": "1024x768",
+    "docHeight": 1108,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 888,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/collaborate/clinical",
+    "viewport": "1024x768",
+    "docHeight": 916,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 695,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/collaborate/agricultural",
+    "viewport": "1024x768",
+    "docHeight": 940,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 719,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/collaborate/technology",
+    "viewport": "1024x768",
+    "docHeight": 989,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 768,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/fund-research/funding-opportunities",
+    "viewport": "1024x768",
+    "docHeight": 1553,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 1332,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/fund-research/equipment",
+    "viewport": "1024x768",
+    "docHeight": 1162,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 941,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/fund-research/sponsor-a-researcher",
+    "viewport": "1024x768",
+    "docHeight": 1034,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 813,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/fund-research/csr",
+    "viewport": "1024x768",
+    "docHeight": 1078,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 857,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/fund-research/philanthropy",
+    "viewport": "1024x768",
+    "docHeight": 1138,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 918,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/news-and-events/news",
+    "viewport": "1024x768",
+    "docHeight": 1024,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 804,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/news-and-events/events",
+    "viewport": "1024x768",
+    "docHeight": 1016,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 796,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/news-and-events/workshops",
+    "viewport": "1024x768",
+    "docHeight": 768,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 548,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/news-and-events/announcements",
+    "viewport": "1024x768",
+    "docHeight": 1635,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 1415,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/impact/research-impact",
+    "viewport": "1024x768",
+    "docHeight": 1027,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 807,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/impact/annual-reports",
+    "viewport": "1024x768",
+    "docHeight": 768,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 548,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/impact/funding-reports",
+    "viewport": "1024x768",
+    "docHeight": 768,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 548,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/contact/general-contact",
+    "viewport": "1024x768",
+    "docHeight": 1116,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 895,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/contact/research-collaboration",
+    "viewport": "1024x768",
+    "docHeight": 845,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 625,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/contact/funding-inquiry",
+    "viewport": "1024x768",
+    "docHeight": 821,
+    "docWidth": 1024,
+    "clientWidth": 1024,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 601,
+      "height": 221
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/",
+    "viewport": "768x1024",
+    "docHeight": 4008,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 3645,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 1188,
+      "height": 256
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/about",
+    "viewport": "768x1024",
+    "docHeight": 2103,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 1739,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/members",
+    "viewport": "768x1024",
+    "docHeight": 1693,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 1329,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/research-projects",
+    "viewport": "768x1024",
+    "docHeight": 1632,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 1269,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/research-team",
+    "viewport": "768x1024",
+    "docHeight": 1862,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 1499,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/publications",
+    "viewport": "768x1024",
+    "docHeight": 1024,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 661,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/current-research",
+    "viewport": "768x1024",
+    "docHeight": 2762,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 2398,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton-lab-setup",
+    "viewport": "768x1024",
+    "docHeight": 2668,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 2305,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 130
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/plant-electrophysiology",
+    "viewport": "768x1024",
+    "docHeight": 1086,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 722,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 130
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/polyhouse",
+    "viewport": "768x1024",
+    "docHeight": 1024,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 661,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/gallery",
+    "viewport": "768x1024",
+    "docHeight": 2534,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 2171,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/contact",
+    "viewport": "768x1024",
+    "docHeight": 1612,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 1249,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton",
+    "viewport": "768x1024",
+    "docHeight": 5044,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 4680,
+      "height": 364
+    },
+    "titleBar": null,
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/about/about-ssasr",
+    "viewport": "768x1024",
+    "docHeight": 1181,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 818,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/about/vision-and-mission",
+    "viewport": "768x1024",
+    "docHeight": 1437,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 1073,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/about/history",
+    "viewport": "768x1024",
+    "docHeight": 1537,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 1173,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/about/governance",
+    "viewport": "768x1024",
+    "docHeight": 1264,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 901,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/about/scientific-advisory",
+    "viewport": "768x1024",
+    "docHeight": 1540,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 1177,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/about/institutional-partners",
+    "viewport": "768x1024",
+    "docHeight": 1305,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 941,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/research/research-areas",
+    "viewport": "768x1024",
+    "docHeight": 2283,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 1919,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/research/research-projects",
+    "viewport": "768x1024",
+    "docHeight": 1382,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 1018,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/research/translational-research",
+    "viewport": "768x1024",
+    "docHeight": 1024,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 661,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/research/featured-research",
+    "viewport": "768x1024",
+    "docHeight": 1853,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 1490,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/technology/upe",
+    "viewport": "768x1024",
+    "docHeight": 2401,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 2038,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/technology/biophotonics",
+    "viewport": "768x1024",
+    "docHeight": 1211,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 848,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/technology/imaging",
+    "viewport": "768x1024",
+    "docHeight": 1243,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 880,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/technology/spectroscopy",
+    "viewport": "768x1024",
+    "docHeight": 1167,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 804,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/technology/ai-computational",
+    "viewport": "768x1024",
+    "docHeight": 1024,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 661,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/facilities/upe-facility",
+    "viewport": "768x1024",
+    "docHeight": 2681,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 2318,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 112
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/facilities/imaging",
+    "viewport": "768x1024",
+    "docHeight": 1810,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 1446,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/facilities/spectroscopy",
+    "viewport": "768x1024",
+    "docHeight": 1122,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 759,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/facilities/molecular-biology",
+    "viewport": "768x1024",
+    "docHeight": 1655,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 1292,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/facilities/computational",
+    "viewport": "768x1024",
+    "docHeight": 1098,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 735,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/researchers/scientists",
+    "viewport": "768x1024",
+    "docHeight": 1172,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 809,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/researchers/principal-investigators",
+    "viewport": "768x1024",
+    "docHeight": 1192,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 829,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/researchers/research-scholars",
+    "viewport": "768x1024",
+    "docHeight": 1921,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 1557,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/publications/journal-articles",
+    "viewport": "768x1024",
+    "docHeight": 1024,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 661,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/publications/reviews",
+    "viewport": "768x1024",
+    "docHeight": 1024,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 661,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/publications/books",
+    "viewport": "768x1024",
+    "docHeight": 1024,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 661,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/publications/patents",
+    "viewport": "768x1024",
+    "docHeight": 1024,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 661,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/publications/reports",
+    "viewport": "768x1024",
+    "docHeight": 1024,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 661,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/translation/technology-pipeline",
+    "viewport": "768x1024",
+    "docHeight": 1306,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 943,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/translation/prototypes",
+    "viewport": "768x1024",
+    "docHeight": 1130,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 767,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/translation/validation",
+    "viewport": "768x1024",
+    "docHeight": 1374,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 1011,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/translation/industry-opportunities",
+    "viewport": "768x1024",
+    "docHeight": 1099,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 735,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/collaborate/academic",
+    "viewport": "768x1024",
+    "docHeight": 1983,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 1620,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/collaborate/industry",
+    "viewport": "768x1024",
+    "docHeight": 1295,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 932,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/collaborate/clinical",
+    "viewport": "768x1024",
+    "docHeight": 1103,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 739,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/collaborate/agricultural",
+    "viewport": "768x1024",
+    "docHeight": 1107,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 743,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/collaborate/technology",
+    "viewport": "768x1024",
+    "docHeight": 1237,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 873,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/fund-research/funding-opportunities",
+    "viewport": "768x1024",
+    "docHeight": 1958,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 1594,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/fund-research/equipment",
+    "viewport": "768x1024",
+    "docHeight": 1437,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 1073,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/fund-research/sponsor-a-researcher",
+    "viewport": "768x1024",
+    "docHeight": 1471,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 1107,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/fund-research/csr",
+    "viewport": "768x1024",
+    "docHeight": 1431,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 1067,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/fund-research/philanthropy",
+    "viewport": "768x1024",
+    "docHeight": 1367,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 1004,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/news-and-events/news",
+    "viewport": "768x1024",
+    "docHeight": 1107,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 744,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/news-and-events/events",
+    "viewport": "768x1024",
+    "docHeight": 1354,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 991,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/news-and-events/workshops",
+    "viewport": "768x1024",
+    "docHeight": 1024,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 661,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/news-and-events/announcements",
+    "viewport": "768x1024",
+    "docHeight": 2321,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 1957,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/impact/research-impact",
+    "viewport": "768x1024",
+    "docHeight": 1170,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 807,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/impact/annual-reports",
+    "viewport": "768x1024",
+    "docHeight": 1024,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 661,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/impact/funding-reports",
+    "viewport": "768x1024",
+    "docHeight": 1024,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 661,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/contact/general-contact",
+    "viewport": "768x1024",
+    "docHeight": 1448,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 1084,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/contact/research-collaboration",
+    "viewport": "768x1024",
+    "docHeight": 1024,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 661,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/contact/funding-inquiry",
+    "viewport": "768x1024",
+    "docHeight": 1024,
+    "docWidth": 768,
+    "clientWidth": 768,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 110
+    },
+    "footer": {
+      "top": 661,
+      "height": 364
+    },
+    "titleBar": {
+      "top": 120,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/",
+    "viewport": "375x667",
+    "docHeight": 4964,
+    "docWidth": 499,
+    "clientWidth": 375,
+    "hOverflow": true,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 4518,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 1277,
+      "height": 472
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/about",
+    "viewport": "375x667",
+    "docHeight": 3163,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 2718,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/members",
+    "viewport": "375x667",
+    "docHeight": 2472,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 2027,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/research-projects",
+    "viewport": "375x667",
+    "docHeight": 2841,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 2396,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 130
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/research-team",
+    "viewport": "375x667",
+    "docHeight": 3037,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 2592,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/publications",
+    "viewport": "375x667",
+    "docHeight": 1466,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 1020,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/current-research",
+    "viewport": "375x667",
+    "docHeight": 4345,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 3900,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 130
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton-lab-setup",
+    "viewport": "375x667",
+    "docHeight": 3244,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 2799,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 170
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/plant-electrophysiology",
+    "viewport": "375x667",
+    "docHeight": 1409,
+    "docWidth": 388,
+    "clientWidth": 375,
+    "hOverflow": true,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 964,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 170
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/polyhouse",
+    "viewport": "375x667",
+    "docHeight": 1094,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 648,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 130
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/gallery",
+    "viewport": "375x667",
+    "docHeight": 4617,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 4172,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/contact",
+    "viewport": "375x667",
+    "docHeight": 1644,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 1199,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton",
+    "viewport": "375x667",
+    "docHeight": 7043,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 6597,
+      "height": 446
+    },
+    "titleBar": null,
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/about/about-ssasr",
+    "viewport": "375x667",
+    "docHeight": 1387,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 941,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/about/vision-and-mission",
+    "viewport": "375x667",
+    "docHeight": 1998,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 1552,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 112
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/about/history",
+    "viewport": "375x667",
+    "docHeight": 2227,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 1781,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/about/governance",
+    "viewport": "375x667",
+    "docHeight": 1682,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 1237,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/about/scientific-advisory",
+    "viewport": "375x667",
+    "docHeight": 2194,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 1749,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 112
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/about/institutional-partners",
+    "viewport": "375x667",
+    "docHeight": 1762,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 1317,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 112
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/research/research-areas",
+    "viewport": "375x667",
+    "docHeight": 2421,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 1975,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/research/research-projects",
+    "viewport": "375x667",
+    "docHeight": 1875,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 1430,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 112
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/research/translational-research",
+    "viewport": "375x667",
+    "docHeight": 1433,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 988,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 112
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/research/featured-research",
+    "viewport": "375x667",
+    "docHeight": 1907,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 1462,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 112
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/technology/upe",
+    "viewport": "375x667",
+    "docHeight": 2196,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 1751,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 152
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/technology/biophotonics",
+    "viewport": "375x667",
+    "docHeight": 1473,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 1027,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/technology/imaging",
+    "viewport": "375x667",
+    "docHeight": 1517,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 1071,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/technology/spectroscopy",
+    "viewport": "375x667",
+    "docHeight": 1413,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 967,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/technology/ai-computational",
+    "viewport": "375x667",
+    "docHeight": 1210,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 765,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 152
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/facilities/upe-facility",
+    "viewport": "375x667",
+    "docHeight": 2689,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 2243,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 192
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/facilities/imaging",
+    "viewport": "375x667",
+    "docHeight": 2019,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 1574,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 112
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/facilities/spectroscopy",
+    "viewport": "375x667",
+    "docHeight": 1323,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 878,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 112
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/facilities/molecular-biology",
+    "viewport": "375x667",
+    "docHeight": 1594,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 1148,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 112
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/facilities/computational",
+    "viewport": "375x667",
+    "docHeight": 1251,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 806,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 112
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/researchers/scientists",
+    "viewport": "375x667",
+    "docHeight": 1466,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 1021,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/researchers/principal-investigators",
+    "viewport": "375x667",
+    "docHeight": 1630,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 1184,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 112
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/researchers/research-scholars",
+    "viewport": "375x667",
+    "docHeight": 2710,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 2265,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 112
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/publications/journal-articles",
+    "viewport": "375x667",
+    "docHeight": 1083,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 638,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 112
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/publications/reviews",
+    "viewport": "375x667",
+    "docHeight": 774,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 328,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/publications/books",
+    "viewport": "375x667",
+    "docHeight": 774,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 328,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/publications/patents",
+    "viewport": "375x667",
+    "docHeight": 1023,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 577,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/publications/reports",
+    "viewport": "375x667",
+    "docHeight": 774,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 328,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/translation/technology-pipeline",
+    "viewport": "375x667",
+    "docHeight": 1764,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 1318,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 130
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/translation/prototypes",
+    "viewport": "375x667",
+    "docHeight": 1400,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 954,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/translation/validation",
+    "viewport": "375x667",
+    "docHeight": 1584,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 1138,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/translation/industry-opportunities",
+    "viewport": "375x667",
+    "docHeight": 1268,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 822,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 130
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/collaborate/academic",
+    "viewport": "375x667",
+    "docHeight": 2125,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 1680,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 130
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/collaborate/industry",
+    "viewport": "375x667",
+    "docHeight": 1548,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 1103,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 130
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/collaborate/clinical",
+    "viewport": "375x667",
+    "docHeight": 1372,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 926,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 130
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/collaborate/agricultural",
+    "viewport": "375x667",
+    "docHeight": 1376,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 930,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 130
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/collaborate/technology",
+    "viewport": "375x667",
+    "docHeight": 1558,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 1113,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 130
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/fund-research/funding-opportunities",
+    "viewport": "375x667",
+    "docHeight": 2956,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 2511,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 130
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/fund-research/equipment",
+    "viewport": "375x667",
+    "docHeight": 2006,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 1561,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/fund-research/sponsor-a-researcher",
+    "viewport": "375x667",
+    "docHeight": 1716,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 1271,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 130
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/fund-research/csr",
+    "viewport": "375x667",
+    "docHeight": 1732,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 1286,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 130
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/fund-research/philanthropy",
+    "viewport": "375x667",
+    "docHeight": 1751,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 1305,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/news-and-events/news",
+    "viewport": "375x667",
+    "docHeight": 1373,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 927,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/news-and-events/events",
+    "viewport": "375x667",
+    "docHeight": 1764,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 1319,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/news-and-events/workshops",
+    "viewport": "375x667",
+    "docHeight": 774,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 328,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/news-and-events/announcements",
+    "viewport": "375x667",
+    "docHeight": 3182,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 2737,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 73
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/impact/research-impact",
+    "viewport": "375x667",
+    "docHeight": 1339,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 894,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 130
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/impact/annual-reports",
+    "viewport": "375x667",
+    "docHeight": 964,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 518,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 91
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/impact/funding-reports",
+    "viewport": "375x667",
+    "docHeight": 1031,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 586,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 130
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/contact/general-contact",
+    "viewport": "375x667",
+    "docHeight": 1601,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 1155,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 130
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/contact/research-collaboration",
+    "viewport": "375x667",
+    "docHeight": 1266,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 820,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 130
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  },
+  {
+    "route": "/biophoton/contact/funding-inquiry",
+    "viewport": "375x667",
+    "docHeight": 1218,
+    "docWidth": 375,
+    "clientWidth": 375,
+    "hOverflow": false,
+    "stage": null,
+    "header": {
+      "top": 0,
+      "height": 70
+    },
+    "footer": {
+      "top": 772,
+      "height": 446
+    },
+    "titleBar": {
+      "top": 80,
+      "height": 130
+    },
+    "backdrop": "rgb(255, 255, 255)"
+  }
+]

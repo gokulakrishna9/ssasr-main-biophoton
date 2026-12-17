@@ -1,0 +1,737 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Fix `src/data/header.js` syntax error — replace `export default headerLabels = [...]` with `const headerLabels = [...]; export default headerLabels;`": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293839308
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293927612
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796294085183
+      }
+    ],
+    "1.2 Fix all 51 page stubs in `src/app_pages/` — replace `export default ComponentName = () =>` with `const ComponentName = () =>` followed by `export default ComponentName;` for every stub file": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293839449
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293967898
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796294123464
+      }
+    ],
+    "1.3 Fix `src/ui_component/ApplicationTitle.jsx` — change `variant=\"h7\"` to `variant=\"h6\"`, correct org name string from \"BioProton\" to \"BioPhoton\", and add an `onMenuClick` prop wired to the hamburger `IconButton`; remove the `Login` button": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293839561
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293996689
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796294162668
+      }
+    ],
+    "2.1 Copy image assets — create `public/ssasr-images/IMAGES/` and `public/ssasr-images/2603/` directories and copy all files from `SSASR webpage updates/IMAGES/` and `SSASR webpage updates/2603/` into those paths respectively; also copy `SSASR webpage updates/graphical abstract.png` to `public/ssasr-images/graphical abstract.png`": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293839651
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796294197618
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796294368238
+      }
+    ],
+    "2.2 Create `src/theme.js` — define and export `ssasrTheme` using MUI `createTheme` with: `palette.primary.main = '#006D77'`, `palette.secondary.main = '#E8A838'`, `shape.borderRadius = 8`, Inter/system-ui font family, and MUI Button/Card/Chip component overrides as specified in the design": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293839779
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796294241225
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796294393215
+      }
+    ],
+    "2.3 Update `src/main.jsx` — wrap `<App />` with `<BrowserRouter>` from `react-router-dom` and wrap the whole tree with `<ThemeProvider theme={ssasrTheme}>` imported from `src/theme.js`; add `lang=\"en\"` to the root HTML element in `index.html`": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293839878
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796294434982
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796294527100
+      }
+    ],
+    "3.1 Restructure `src/data/header.js` — replace the existing broken array with the clean `navigationSections` array defined in the design: 13 section objects each with `id`, `label`, `path`, and `items` array; every sub-page item has `id`, `label`, `path`, `component`; export as `export default navigationSections`": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293839971
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796294579137
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796294949290
+      }
+    ],
+    "3.2 Create `src/data/researchers.js` — export the `researchers` array with all 11 researcher objects as defined in the design data model: `id`, `name`, `role`, `affiliation`, `category`, `bio`, and optional `photo`, `orcid`, `email`, `verificationNote` fields; include the duplicate-ORCID `verificationNote` for Nagashri and Archana": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293840060
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796294610052
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796294981652
+      }
+    ],
+    "3.3 Create `src/data/publications.js` — export the `publications` array with the 2025 Chandra et al. journal article and the Thought-to-Speech US patent, each with all schema fields (`id`, `type`, `title`, `authors`, `year`, `journal`, `doi`, `abstract`, etc.)": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293840152
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796294647512
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796295016853
+      }
+    ],
+    "3.4 Create `src/data/facilities.js` — export the `facilities` array with 5 facility objects (BPE Lab, Imaging, Spectroscopy, Molecular Biology, Computational); each entry has `id`, `name`, `description`, `equipment`, `operationalSince`, and `images` array with `src`, `alt`, `copyrightCleared`, and optional `identificationNote`": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293840245
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796294678141
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796295056203
+      }
+    ],
+    "3.5 Create `src/data/news.js` — export the `news` array with 4 entries: Palacký MOU announcement (2026-03-30), Palacký seminar event (2026-03-30), 2025 Arabidopsis publication announcement, and 2024 UPE webinar event; include `image` objects with `src`, `alt`, `copyrightCleared`": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293840348
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796294713576
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796295099207
+      }
+    ],
+    "3.6 Create `src/data/researchAreas.js` — export the `researchAreas` array with 6 research pillar objects (Biophotonics, UPE, Plant Science, Biomedical Research, Computational Science, Technology Development); include `id`, `title`, `description`, and `image` objects where available": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293840446
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796294751258
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796295212718
+      }
+    ],
+    "3.7 Create `src/data/homeContent.js` — export the `homeContent` object with: `heroHeadline`, `heroSubheadline`, `heroSupportingCopy`, `primaryCta`, `secondaryCtaList`, `technologyPipelineSteps` (8 stages), `fundingPanelHeading`, `fundingPanelCopy`, `fundingTiers` (5 tiers with ranges and descriptions), `fundingTiersNote`, and `heroCarouselImages` array": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293840547
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796294793245
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796295252983
+      }
+    ],
+    "4.1 Create `src/ui_component/PageShell.jsx` — component accepting `title`, `subtitle?`, `breadcrumbs?`, `children`, `maxWidth?` props; renders MUI `Container` with consistent padding, optional MUI `Breadcrumbs` with router `Link` elements, and a `SectionHeading` at the top": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293840644
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796295442803
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796295790021
+      }
+    ],
+    "4.2 Create `src/ui_component/SectionHeading.jsx` — component accepting `title`, `subtitle?`, `align?` (default `\"left\"`), `divider?` props; renders MUI `Typography` h4 with optional subtitle and optional `Divider`": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293840737
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796295323885
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796295402516
+      }
+    ],
+    "4.3 Create `src/ui_component/ResearchCard.jsx` — component accepting `title`, `description`, `image?`, `imageAlt?`, `onClick?`, `elevation?` props; renders MUI `Card` with optional `CardMedia`, `CardContent` with 3-line CSS clamp on description, and optional `CardActions` \"Learn more →\" button": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293840819
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796295490890
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796295790187
+      }
+    ],
+    "4.4 Create `src/ui_component/ResearcherCard.jsx` — component accepting `name`, `role`, `affiliation`, `photo?`, `bio?`, `orcid?`, `email?`, `verificationNote?` props; renders MUI `Card` with `Avatar` (photo or initials fallback with teal background), ORCID `Chip` linking to `https://orcid.org/{orcid}`, email `Chip` as `mailto:` link, and an MUI `Alert severity=\"warning\"` when `verificationNote` is present": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293840905
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796295525616
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796295791317
+      }
+    ],
+    "4.5 Create `src/ui_component/CtaButton.jsx` — component accepting `label`, `to`, `variant?` (default `\"contained\"`), `size?`, `color?` props; uses `useNavigate` from `react-router-dom` to navigate on click; renders a styled MUI `Button`": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293840988
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796295563118
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796295792120
+      }
+    ],
+    "4.6 Create `src/ui_component/EvidenceMaturityLabel.jsx` — component accepting `level` (1–8) and `label?` props; renders MUI `Chip` with colour-coded background: levels 1–2 grey, 3–4 blue, 5–6 amber, 7–8 green; label format `\"Maturity: {level}/8 — {defaultLabel}\"`": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293841086
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796295600739
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796295793119
+      }
+    ],
+    "4.7 Create `src/ui_component/PublicationCard.jsx` — component accepting `title`, `authors`, `year`, `journal?`, `doi?`, `type`, `abstract?` props; renders MUI `Paper variant=\"outlined\"` with type `Chip`, title, authors/year, optional italic journal, optional expandable abstract, and DOI link opening `https://doi.org/{doi}` in a new tab": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293841174
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796295838075
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796295928505
+      }
+    ],
+    "4.8 Create `src/ui_component/NewsCard.jsx` — component accepting `title`, `date`, `summary`, `type`, `image?` props; renders MUI `Card` with optional `CardMedia` using `title` as alt text, type `Chip`, formatted date, title, and summary": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293841258
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796295838877
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796295929286
+      }
+    ],
+    "5.1 Update `src/App.jsx` — add `ThemeProvider` (import from `src/theme.js`), import all 51 existing page stubs plus `HomePage` and `NotFoundPage`, build `menus` prop from `navigationSections` using `useNavigate` (each sub-item's `onClick` calls `navigate(item.path)`), replace `<CustomBottomNavigation>` with the full `<Routes>` tree including all section routes with `<Navigate>` index redirects and the `<Route path=\"*\" element={<NotFoundPage/>}>` catch-all; add `drawerOpen` state wired to `ApplicationTitle`'s `onMenuClick` prop": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293841356
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796295966576
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796296113806
+      }
+    ],
+    "5.3 Checkpoint — run `npm run build` and verify zero build errors; run the dev server and confirm the app loads at `/`, menu dropdowns open and navigate to pages, and the 404 page appears for unknown paths": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293841451
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796296151265
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796296283750
+      }
+    ],
+    "6.1 Create `src/app_pages/HomePage.jsx` — import `homeContent` and `researchAreas` from the data layer and `PageShell`, `SectionHeading`, `ResearchCard`, `CtaButton`, `EmblaCarousel` from the component layer; render: HeroSection (teal gradient `Box`) with h1 headline, h4 subheadline, body copy, primary CTA button, and two secondary CTA buttons; `EmblaCarousel` with `heroCarouselImages`; Research Pillars grid (6× `ResearchCard`); Technology Pipeline stepper; Featured Research card (2025 paper with graphical abstract image); Facilities section with BPE Lab photo; Funding panel; wrap the page in `<main>` semantic landmark": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293841553
+      },
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796296362766
+      }
+    ],
+    "7.1 Implement `AboutSSASRAbout.jsx` — use `PageShell` title=\"About SSASR\"; render org details (full name, founding date 20 Sep 2014, registered date 25 Sep 2014, founder, address, phone, email) in a semantic `<address>` block; source all strings from inline page constants (org identity data)": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293841657
+      }
+    ],
+    "7.2 Implement `AboutSSASRVisionAndMission.jsx` — `PageShell` with vision statement, two taglines (\"Invent, Design and Make in India\"; \"Advancing knowledge. Enabling innovation. Creating impact.\"), and ecosystem description": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293841745
+      }
+    ],
+    "7.3 Implement `AboutSSASRHistory.jsx` — `PageShell` with a timeline (MUI Timeline or simple ordered list) covering: BPE Lab Jan 2018, UPE webinar Jan 2024, 2025 Arabidopsis publication, Mar 2026 Palacký MOU and seminar; source event data from `news.js` where possible": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293841844
+      }
+    ],
+    "7.4 Implement `AboutSSASRGovernance.jsx` — `PageShell`; import `researchers` from `researchers.js`; render `ResearcherCard` for each entry where `category === \"ssasr-leadership\"`": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293841944
+      }
+    ],
+    "7.5 Implement `AboutSSASRScientificAdvisory.jsx` — `PageShell`; import `researchers`; render `ResearcherCard` for each entry where `category === \"international-collaborator\"` in a grid": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293842048
+      }
+    ],
+    "7.6 Implement `AboutSSASRInstitutionalPartners.jsx` — `PageShell`; render three partner sections (SSSUHE, SMSIMSR, Palacký University Olomouc) each with name, country, and brief description": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293842151
+      }
+    ],
+    "8.1 Implement `ResearchAreas.jsx` — `PageShell`; import `researchAreas`; render a responsive MUI `Grid` of `ResearchCard` components, one per research area, with `onClick` navigating to the relevant technology or sub-page": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293842280
+      }
+    ],
+    "8.2 Implement `ResearchProjects.jsx` — `PageShell`; describe at minimum two active projects: UPE/plant stress programme and Thought-to-Speech UPE communication system (PI: Prof. D. Hanumanth Rao Naidu, resulted in a US patent); source patent data from `publications.js`": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293842410
+      }
+    ],
+    "8.3 Implement `FeaturedResearch.jsx` — `PageShell`; import `publications`; find the entry with `id === \"chandra-2025-arabidopsis\"`; render it with `PublicationCard` and display `graphical abstract.png` (`/ssasr-images/graphical abstract.png`) alongside the card; include the leaf UPE image if copyright cleared": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293842513
+      }
+    ],
+    "8.4 Implement `ResearchTranslationalResearch.jsx` — `PageShell`; import `homeContent.technologyPipelineSteps`; render the 8-stage Discovery-to-Translation pipeline as a horizontal stepper or numbered list; include a brief paragraph about SSASR's current pipeline position": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293842611
+      }
+    ],
+    "9.1 Implement `TechnologyUPE.jsx` — `PageShell`; define UPE, biological origin (oxidative metabolism, ROS), list potential applications; render `EvidenceMaturityLabel level={3}`; display the UPE explainer infographic (`/ssasr-images/2603/ChatGPT Image Mar 26, 2026, 09_08_22 AM.png`) with appropriate alt text": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293842704
+      }
+    ],
+    "9.2 Implement `TechnologyBiophotonics.jsx` — `PageShell`; describe PMT-based photon detection and bandpass filters; list BPE Lab specs (52mm PMTs, dark boxes to -23.5°C, cryogenic CCD cameras); render `EvidenceMaturityLabel level={3}`": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293842788
+      }
+    ],
+    "9.3 Implement `TechnologyImaging.jsx` — `PageShell`; describe CCD-based 2D in-vivo biophoton imaging and the Andor BC43 sCMOS collaboration; render `EvidenceMaturityLabel level={3}`": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293842888
+      }
+    ],
+    "9.4 Implement `TechnologySpectroscopy.jsx` — `PageShell`; describe spectral UPE characterisation using bandpass filter methodology; render `EvidenceMaturityLabel level={3}`": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293842984
+      }
+    ],
+    "9.5 Implement `TechnologyAIComputational.jsx` — `PageShell`; describe ML for spectral classification and temporal analysis; explicitly state this is a planned future research direction, not a deployed system; render `EvidenceMaturityLabel level={1}`": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293843078
+      }
+    ],
+    "10.1 Implement `FacilityUPE.jsx` — `PageShell`; import `facilities` and find entry `id === \"bpe-lab\"`; render: \"Operational since January 2018\", full equipment list as MUI `List`, cost context (quoted 100,000 Euros; built for ₹30,000), dark chamber photograph with caption; use `operationalSince` field for the human-readable date string": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293843161
+      }
+    ],
+    "10.2 Implement `FacilitiesImaging.jsx`, `FacilitiesSpectroscopy.jsx`, `FacilitiesMolecularBiology.jsx`, `FacilitiesComputational.jsx` — each uses `PageShell` and renders its matching `facilities.js` entry with equipment list; `FacilitiesImaging` references the Andor BC43 sCMOS system": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293843261
+      }
+    ],
+    "11.1 Implement `ResearchersScientists.jsx` — `PageShell`; import `researchers`; render `ResearcherCard` for each entry where `category === \"ssasr-scientific-team\"` in a responsive grid": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293843355
+      }
+    ],
+    "11.2 Implement `ResearchersPrincipalInvestigators.jsx` — `PageShell`; render `ResearcherCard` for `category === \"ssasr-leadership\"` entries": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293843454
+      }
+    ],
+    "11.3 Implement `ResearchersResearchScholars.jsx` — `PageShell`; render `ResearcherCard` for `category === \"research-scholar\"` entries in one section; render `ResearcherCard` for `category === \"academic-collaborator\"` entries (Dr. Ramya Raghavan) in a clearly labelled \"Academic Collaborators\" subsection": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293843545
+      }
+    ],
+    "12.1 Implement `PublicationsJournalArticles.jsx` — `PageShell`; import `publications`; filter `type === \"journal-article\"`; render `PublicationCard` for each; if list is empty render MUI `Alert severity=\"info\"` message": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293843650
+      }
+    ],
+    "12.2 Implement `PublicationsPatents.jsx` — `PageShell`; filter `publications` for `type === \"patent\"`; render `PublicationCard` for the Thought-to-Speech US patent": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293843752
+      }
+    ],
+    "12.3 Implement `PublicationsReviews.jsx`, `PublicationsBooks.jsx`, `PublicationsReports.jsx` — each `PageShell` filters `publications.js` by its type and renders `PublicationCard` components or the empty-state `Alert` when no matching entries exist": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293843847
+      }
+    ],
+    "13.1 Implement `NewsAndEventsNews.jsx`, `NewsAndEventsEvents.jsx`, `NewsAndEventsWorkshops.jsx`, `NewsAndEventsAnnouncements.jsx` — each uses `PageShell` and renders a grid of `NewsCard` components filtered from `news.js` by `type`; `Workshops` and any other empty type renders the empty-state `Alert`": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293843991
+      }
+    ],
+    "14.1 Implement `ContactGeneralContact.jsx` — `PageShell`; render address/phone/email in `<address>` semantic element; build a controlled React form (name, email, subject, message `TextField` components) with client-side validation on submit (empty field → inline `FormHelperText` error adjacent to the field, no navigation); on successful validation show MUI `Snackbar`/`Alert` confirmation; associate each `TextField` with a visible `label` and `aria-describedby` pointing to the error helper text `id`": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293844087
+      }
+    ],
+    "14.2 Implement `ContactResearchCollaboration.jsx` and `ContactFundingInquiry.jsx` — each uses `PageShell`; renders context copy and a styled `mailto:` link with the specified subject line": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293844187
+      }
+    ],
+    "15.1 Implement `FundResearchFundingOpportunities.jsx` — `PageShell`; list the six priority funding programmes as cards (Advanced Instrumentation, UPE Imaging, AI for Biological Photonics, Plant Stress Diagnostics, Human Biophotonics, Integrated Omics Validation); render the five funding tiers from `homeContent.fundingTiers`; include the `fundingTiersNote` disclaimer": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293844278
+      }
+    ],
+    "15.2 Implement `FundResearchSponsorAResearcher.jsx` — `PageShell`; describe the researcher sponsorship model; include a `CtaButton to=\"/contact/funding-inquiry\"`": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293844378
+      }
+    ],
+    "15.3 Implement `FundResearchEquipment.jsx`, `FundResearchCSR.jsx`, `FundResearchPhilanthropy.jsx` — each `PageShell` with relevant content copy describing the funding channel": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293844478
+      }
+    ],
+    "16.1 Implement `CollaborateAcademic.jsx` — `PageShell`; describe academic partnership opportunities; reference the Palacký University Olomouc MOU (March 2026) as a live example; display the MOU signing photograph (`/ssasr-images/IMAGES/Z6R_5547 7_R.jpg`) with the caption from `news.js`": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293844580
+      }
+    ],
+    "16.2 Implement `CollaborateIndustry.jsx` — `PageShell`; describe technology licensing and joint development; reference the 8-stage technology pipeline": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293844678
+      }
+    ],
+    "16.3 Implement `CollaborateClinical.jsx` — `PageShell`; note clinical applications are under investigation; render `EvidenceMaturityLabel level={2}` to signal pre-clinical stage": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293844779
+      }
+    ],
+    "16.4 Implement `CollaborateAgricultural.jsx` — `PageShell`; describe plant stress diagnostics (UPE-based optical phenotyping for precision agriculture) collaboration opportunities": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293844872
+      }
+    ],
+    "16.5 Implement `CollaborateTechnology.jsx` — `PageShell`; describe technology collaboration pathways for instrument development and spin-out opportunities": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293844978
+      }
+    ],
+    "17.1 Implement `TranslationTechnologyPipeline.jsx` — `PageShell`; import `homeContent.technologyPipelineSteps`; render the 8-stage pipeline as a detailed horizontal stepper with stage descriptions": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293845086
+      }
+    ],
+    "17.2 Implement `TranslationPrototypes.jsx`, `TranslationValidation.jsx`, `TranslationIndustryOpportunities.jsx` — each `PageShell` with stage-appropriate content": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293845177
+      }
+    ],
+    "17.3 Implement `ImpactResearchImpact.jsx`, `ImpactAnnualReports.jsx`, `ImpactFundingReports.jsx` — each `PageShell` with relevant headings, content copy, and empty-state messaging for reports not yet available": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293845275
+      }
+    ],
+    "17.4 Create `src/app_pages/NotFoundPage.jsx` — `PageShell title=\"Page Not Found\"`; render an informative message; include `CtaButton to=\"/\" label=\"Return to Home\"`; declare with `const` and `export default`": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293845380
+      }
+    ],
+    "18. Checkpoint — full site smoke test": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293845485
+      }
+    ],
+    "19.1 Delete `src/ui_component/MenuBar.jsx` (empty placeholder file superseded by `MenuBarWithRouter.jsx`)": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293845583
+      }
+    ],
+    "19.2 Delete `src/App.css`, `src/css/base.css`, `src/css/embla.css`, `src/css/sandbox.css` — verify no remaining imports reference these files before deleting": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293845685
+      }
+    ],
+    "20. Final checkpoint — production build and accessibility": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796293845787
+      }
+    ],
+    "1. Fix existing code defects": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796294162810
+      }
+    ],
+    "2. Set up project infrastructure": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796294527206
+      }
+    ],
+    "3. Build the data layer": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796295253153
+      }
+    ],
+    "4. Build the component layer": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796295929419
+      }
+    ],
+    "5. Wire routing and navigation": [
+      {
+        "executionId": "923b8f46-2290-4f60-b690-18afa36b52fe",
+        "chatSessionId": "sess_14decbd7-1199-4228-b623-bcca59b4704b",
+        "timestamp": 1796296283900
+      }
+    ]
+  }
+}
