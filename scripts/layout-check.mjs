@@ -8,8 +8,8 @@
 // --serve starts `vite preview` on the port of --base, waits for it, and stops it when the check ends.
 // Without --serve, start `npx vite preview --port 4173` yourself.
 //
-// --assert checks the measurements against requirements 10.2 to 10.4 and the 3.1 budgets, using
-// scripts/layout-inventory.json (route -> class C/E, optional "exception"; "note" is informational and ignored).
+// Every context emulates prefers-reduced-motion, and a second pass per viewport loads each route with a history\n// index of 1 so the Back button is shown; --assert checks it adds no title-bar or document height.\n// --assert checks the measurements against requirements 10.2 to 10.4 and the 3.1 budgets, using
+// scripts/layout-inventory.json (route -> class C/E, optional "exception"; "note" is informational and ignored; "backButtonWrap" accepts one extra title line from the Back button below 600px wide).
 // It exits with code 1 and lists every failure.
 import fs from "node:fs";
 import path from "node:path";
@@ -80,52 +80,67 @@ if (args.serve === true) {
   }
 }
 
+// Every context emulates reduced motion, so the page transition and menu motion are off and no
+// measurement is taken mid-animation.
 const browser = await chromium.launch({ channel: "chrome" });
 const results = [];
-
-for (const viewport of VIEWPORTS) {
-  const context = await browser.newContext({ viewport });
-  const page = await context.newPage();
-  for (const route of routes) {
-    await page.goto(BASE + route, { waitUntil: "networkidle" });
-    await page.evaluate(async () => {
-      // Wait for web fonts (Nunito) so heights are measured after the font swap.
-      await document.fonts.ready;
-      // Force lazy images to load so the measured height is final.
-      document.querySelectorAll("img[loading=lazy]").forEach((img) => img.removeAttribute("loading"));
-      await Promise.all([...document.images].map((img) => (img.complete ? null : new Promise((r) => { img.onload = img.onerror = r; }))));
-    });
-    const m = await page.evaluate(() => {
-      const de = document.documentElement;
-      const stage = document.querySelector("[data-stage]");
-      const rect = stage ? stage.getBoundingClientRect() : null;
-      const visible = (sel) => {
-        const el = document.querySelector(sel);
+/** Loads a route, waits for fonts and images, and returns its measurements. */
+async function measureRoute(page, route) {
+  await page.goto(BASE + route, { waitUntil: "networkidle" });
+  await page.evaluate(async () => {
+    // Wait for web fonts (Nunito) so heights are measured after the font swap.
+    await document.fonts.ready;
+    // Force lazy images to load so the measured height is final.
+    document.querySelectorAll("img[loading=lazy]").forEach((img) => img.removeAttribute("loading"));
+    await Promise.all([...document.images].map((img) => (img.complete ? null : new Promise((r) => { img.onload = img.onerror = r; }))));
+  });
+  return page.evaluate(() => {
+    const de = document.documentElement;
+    const stage = document.querySelector("[data-stage]");
+    const rect = stage ? stage.getBoundingClientRect() : null;
+    const visible = (sel) => {
+      const el = document.querySelector(sel);
+      if (!el) return null;
+      const r = el.getBoundingClientRect();
+      return { top: Math.round(r.top + window.scrollY), height: Math.round(r.height) };
+    };
+    return {
+      docHeight: de.scrollHeight,
+      docWidth: de.scrollWidth,
+      clientWidth: de.clientWidth,
+      hOverflow: de.scrollWidth > de.clientWidth,
+      stage: rect ? { left: Math.round(rect.left), width: Math.round(rect.width), height: Math.round(rect.height), top: Math.round(rect.top + window.scrollY) } : null,
+      header: visible("header"),
+      footer: visible("footer"),
+      titleBar: (() => {
+        // The title bar is the section that holds the breadcrumb navigation (PageTitle).
+        const el = document.querySelector("main section:has(nav[aria-label=breadcrumb])");
         if (!el) return null;
         const r = el.getBoundingClientRect();
         return { top: Math.round(r.top + window.scrollY), height: Math.round(r.height) };
-      };
-      return {
-        docHeight: de.scrollHeight,
-        docWidth: de.scrollWidth,
-        clientWidth: de.clientWidth,
-        hOverflow: de.scrollWidth > de.clientWidth,
-        stage: rect ? { left: Math.round(rect.left), width: Math.round(rect.width), height: Math.round(rect.height), top: Math.round(rect.top + window.scrollY) } : null,
-        header: visible("header"),
-        footer: visible("footer"),
-        titleBar: (() => {
-          // The title bar is the section that holds the breadcrumb navigation (PageTitle).
-          const el = document.querySelector("main section:has(nav[aria-label=breadcrumb])");
-          if (!el) return null;
-          const r = el.getBoundingClientRect();
-          return { top: Math.round(r.top + window.scrollY), height: Math.round(r.height) };
-        })(),
-        backdrop: stage && stage.parentElement ? getComputedStyle(stage.parentElement).backgroundColor : getComputedStyle(document.body).backgroundColor,
-      };
-    });
-    results.push({ route, viewport: `${viewport.width}x${viewport.height}`, ...m });
-  }
+      })(),
+      backButtons: document.querySelectorAll('[data-testid="back-button"]').length,
+      backdrop: stage && stage.parentElement ? getComputedStyle(stage.parentElement).backgroundColor : getComputedStyle(document.body).backgroundColor,
+    };
+  });
+}
+for (const viewport of VIEWPORTS) {
+  // Pass 1: every route is the first entry of the visit (direct entry), so there is no Back button.
+  const context = await browser.newContext({ viewport, reducedMotion: "reduce" });
+  const page = await context.newPage();
+  const direct = new Map();
+  for (const route of routes) direct.set(route, await measureRoute(page, route));
   await context.close();
+  // Pass 2: the same routes with a history index of 1, which React Router reads on load, so the
+  // Back button is shown as it is after navigating from another page.
+  const withBackContext = await browser.newContext({ viewport, reducedMotion: "reduce" });
+  await withBackContext.addInitScript(() => history.replaceState({ idx: 1, key: "layout-check", usr: null }, ""));
+  const withBackPage = await withBackContext.newPage();
+  for (const route of routes) {
+    const withBack = await measureRoute(withBackPage, route);
+    results.push({ route, viewport: `${viewport.width}x${viewport.height}`, ...direct.get(route), withBack });
+  }
+  await withBackContext.close();
 }
 await browser.close();
 
@@ -161,6 +176,19 @@ if (ASSERT) {
   }
   for (const r of results) {
     const entry = inventory[r.route] ?? {};
+    // Back button (ssasr-page-transitions 8.1, 8.3): none on a direct entry, exactly one after in-site
+    // navigation, and its appearance changes neither the title bar height nor the document height.
+    if (r.backButtons !== 0) fail(r, `${r.backButtons} Back button(s) on a direct entry (expected 0)`);
+    if (r.withBack) {
+      if (r.withBack.backButtons !== 1) fail(r, `${r.withBack.backButtons} Back button(s) after in-site navigation (expected 1)`);
+      // A "backButtonWrap" entry accepts one extra title line on phones (below 600px wide) only.
+      const wrapAccepted = Boolean(entry.backButtonWrap) && Number(r.viewport.split("x")[0]) < 600;
+      if (r.titleBar && r.withBack.titleBar && r.withBack.titleBar.height !== r.titleBar.height && !wrapAccepted) {
+        fail(r, `title bar grows with the Back button (${r.titleBar.height}px -> ${r.withBack.titleBar.height}px)`);
+      }
+      if (r.withBack.docHeight !== r.docHeight && !wrapAccepted) fail(r, `document height changes with the Back button (${r.docHeight}px -> ${r.withBack.docHeight}px)`);
+      if (r.withBack.hOverflow) fail(r, `horizontal overflow with the Back button (${r.withBack.docWidth} > ${r.withBack.clientWidth})`);
+    }
     // Requirement 10.4: no horizontal scrollbar at any viewport.
     if (r.hOverflow) fail(r, `horizontal overflow (${r.docWidth} > ${r.clientWidth})`);
 

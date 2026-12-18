@@ -5,12 +5,15 @@ import Drawer from "@mui/material/Drawer";
 import IconButton from "@mui/material/IconButton";
 import useMediaQuery from "@mui/material/useMediaQuery";
 import MenuIcon from "@mui/icons-material/Menu";
+import { useTheme } from "@mui/material/styles";
+import type { Theme } from "@mui/material/styles";
 import type { NavItem } from "../data/types";
 import { HEADER_COLLAPSE_QUERY, tokens } from "../theme/theme";
 import { isPastStickyThreshold } from "../utils/scrollThreshold";
 import { mergeSx } from "../layout/sx";
-import { LAYOUT } from "../layout/tokens";
+import { LAYOUT, MOTION } from "../layout/tokens";
 import type { WithSx } from "../layout/types";
+import { useReducedMotion } from "../utils/useReducedMotion";
 
 export interface SiteHeaderProps extends WithSx {
   navItems: NavItem[];
@@ -52,6 +55,8 @@ function ariaCurrent(item: NavItem, currentPath: string): "page" | "true" | unde
 
 export default function SiteHeader({ navItems, currentPath, title, sx }: SiteHeaderProps) {
   const collapsed = useMediaQuery(HEADER_COLLAPSE_QUERY);
+  const reduceMotion = useReducedMotion();
+  const theme = useTheme();
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [sticky, setSticky] = useState(false);
   const [headerHeight, setHeaderHeight] = useState(0);
@@ -77,8 +82,19 @@ export default function SiteHeader({ navItems, currentPath, title, sx }: SiteHea
     display: "block",
     textDecoration: "none",
     color: tokens.navDefault,
+    // A color change is not motion, so it stays under reduced motion.
+    transition: (t: Theme) => t.transitions.create("color", { duration: t.transitions.duration.shorter }),
     "&:hover": { color: tokens.navHover },
   } as const;
+  /** Closed offset and transition of a dropdown; the open state resets the transform (see the parent li). */
+  const menuMotion = (axis: "X" | "Y", sign: 1 | -1) =>
+    reduceMotion
+      ? ({ transform: "none", transition: "none" } as const)
+      : {
+          transform: `translate${axis}(${sign * MOTION.menuShiftPx}px)`,
+          transition: (t: Theme) =>
+            t.transitions.create(["opacity", "transform"], { duration: t.transitions.duration.shorter }),
+        };
 
   /** A dropdown entry; entries with their own sub-items open a flyout to the right. */
   const renderDesktopSubItem = (sub: NavItem, flipLeft = false) => {
@@ -91,7 +107,7 @@ export default function SiteHeader({ navItems, currentPath, title, sx }: SiteHea
           position: "relative",
           border: "1px solid #ccc",
           "& + li": { borderTop: 0 },
-          "&:hover > ul, &:focus-within > ul": { opacity: 1, pointerEvents: "auto" },
+          "&:hover > ul, &:focus-within > ul": { opacity: 1, pointerEvents: "auto", transform: "none" },
         }}
       >
         <Box
@@ -120,6 +136,7 @@ export default function SiteHeader({ navItems, currentPath, title, sx }: SiteHea
               zIndex: 2,
               opacity: 0,
               pointerEvents: "none",
+              ...menuMotion("X", flipLeft ? 1 : -1),
             }}
           >
             {nested.map((n) => renderDesktopSubItem(n, flipLeft))}
@@ -226,7 +243,7 @@ export default function SiteHeader({ navItems, currentPath, title, sx }: SiteHea
                     key={`${item.path}|${item.label}`}
                     sx={{
                       position: "relative",
-                      "&:hover > ul, &:focus-within > ul": { opacity: 1, pointerEvents: "auto" },
+                      "&:hover > ul, &:focus-within > ul": { opacity: 1, pointerEvents: "auto", transform: "none" },
                     }}
                   >
                     <Box
@@ -239,7 +256,23 @@ export default function SiteHeader({ navItems, currentPath, title, sx }: SiteHea
                         p: { xs: "14px", xl: "12px" },
                         color: selected ? tokens.accentOrange : tokens.navDefault,
                         fontWeight: selected ? 700 : 400,
-                        borderBottom: selected ? `3px solid ${tokens.accentOrange}` : "3px solid transparent",
+                        // The border keeps its space for every link; the bar grows over it from the left.
+                        position: "relative",
+                        borderBottom: "3px solid transparent",
+                        "&::before": {
+                          content: '""',
+                          position: "absolute",
+                          left: 0,
+                          right: 0,
+                          bottom: "-3px",
+                          height: "3px",
+                          backgroundColor: tokens.accentOrange,
+                          transformOrigin: "left",
+                          transform: selected ? "scaleX(1)" : "scaleX(0)",
+                          transition: reduceMotion
+                            ? "none"
+                            : (t: Theme) => t.transitions.create("transform", { duration: t.transitions.duration.shorter }),
+                        },
                         "&:hover": { color: selected ? tokens.accentOrange : tokens.navHover },
                         ...(hasSub ? { "&::after": triangleSx } : {}),
                       }}
@@ -263,6 +296,7 @@ export default function SiteHeader({ navItems, currentPath, title, sx }: SiteHea
                           zIndex: 1,
                           opacity: 0,
                           pointerEvents: "none",
+                          ...menuMotion("Y", -1),
                         }}
                       >
                         {subItems.map((sub) => renderDesktopSubItem(sub, flyoutsLeft))}
@@ -282,6 +316,11 @@ export default function SiteHeader({ navItems, currentPath, title, sx }: SiteHea
           anchor="top"
           open={drawerOpen}
           onClose={closeDrawer}
+          transitionDuration={
+            reduceMotion
+              ? 0
+              : { enter: theme.transitions.duration.enteringScreen, exit: theme.transitions.duration.leavingScreen }
+          }
           PaperProps={{ sx: { width: "100%", backgroundColor: "#ffffff" } }}
         >
           <Box component="nav" aria-label="main navigation" sx={{ width: "100%" }}>

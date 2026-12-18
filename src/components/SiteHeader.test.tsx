@@ -4,7 +4,7 @@ import userEvent from "@testing-library/user-event";
 import { MemoryRouter, Route, Routes, useLocation } from "react-router-dom";
 import SiteHeader from "./SiteHeader";
 import type { NavItem } from "../data/types";
-import { HEADER_COLLAPSE_QUERY } from "../theme/theme";
+import { HEADER_COLLAPSE_QUERY, theme } from "../theme/theme";
 
 const items: NavItem[] = [
   { label: "Home", path: "/" },
@@ -224,5 +224,135 @@ describe("SiteHeader nested navigation and styles", () => {
     expect(getComputedStyle(plants.closest("ul") as HTMLElement).marginLeft).toBe("30px");
     await user.click(plants);
     await waitFor(() => expect(screen.queryByRole("link", { name: "Plants" })).toBeNull());
+  });
+});
+
+describe("SiteHeader motion", () => {
+  /** matchMedia mock that answers each query separately. */
+  function mockQueries({ mobile = false, reduce = false }: { mobile?: boolean; reduce?: boolean }) {
+    window.matchMedia = vi.fn().mockImplementation((query: string) => ({
+      matches: query === HEADER_COLLAPSE_QUERY ? mobile : query.includes("prefers-reduced-motion") ? reduce : false,
+      media: query,
+      onchange: null,
+      addListener: vi.fn(),
+      removeListener: vi.fn(),
+      addEventListener: vi.fn(),
+      removeEventListener: vi.fn(),
+      dispatchEvent: vi.fn(),
+    })) as unknown as typeof window.matchMedia;
+  }
+  function setupMotion(currentPath = "/") {
+    return render(
+      <MemoryRouter>
+        <SiteHeader navItems={nested} currentPath={currentPath} title="SSASR" />
+      </MemoryRouter>,
+    );
+  }
+  const allCss = () =>
+    Array.from(document.querySelectorAll("style"))
+      .map((s) => s.textContent + Array.from((s as HTMLStyleElement).sheet?.cssRules ?? []).map((r) => r.cssText).join(""))
+      .join("");
+  /** CSS rule text for an element's emotion class and a pseudo selector suffix, e.g. "::before". */
+  function ruleFor(el: Element, suffix: string): string {
+    const css = allCss().replace(/\s+/g, " ");
+    return [...el.classList]
+      .map((c) => {
+        const m = css.match(new RegExp(`\\.${c}${suffix.replace(/[:]/g, "\\:")}\\s*\\{([^}]*)\\}`));
+        return m ? m[1] : "";
+      })
+      .join(" ");
+  }
+
+  it("keeps a closed dropdown at opacity 0 and slides it with a 200ms opacity and transform transition", () => {
+    mockQueries({});
+    setupMotion();
+    const style = getComputedStyle(screen.getByTestId("sub-menu"));
+    expect(style.opacity).toBe("0");
+    expect(style.transform).toBe("translateY(-8px)");
+    expect(style.transition).toContain("opacity 200ms");
+    expect(style.transition).toContain("transform 200ms");
+  });
+
+  it("resets the transform in the open (hover and focus-within) rule", () => {
+    mockQueries({});
+    setupMotion();
+    expect(allCss()).toMatch(/:hover\s*>\s*ul[^}]*transform:\s*none/);
+    expect(allCss()).toMatch(/:focus-within\s*>\s*ul[^}]*transform:\s*none/);
+  });
+
+  it("removes the slide and the transition under reduced motion, keeping opacity 0", () => {
+    mockQueries({ reduce: true });
+    setupMotion();
+    const style = getComputedStyle(screen.getByTestId("sub-menu"));
+    expect(style.opacity).toBe("0");
+    expect(style.transform).toBe("none");
+    expect(style.transition).toBe("none");
+  });
+
+  it("transitions the link color in 200ms, also under reduced motion", () => {
+    for (const reduce of [false, true]) {
+      cleanup();
+      mockQueries({ reduce });
+      setupMotion();
+      expect(getComputedStyle(screen.getByRole("link", { name: "Research" })).transition).toContain("color 200ms");
+    }
+  });
+
+  it("shows the active indicator on the selected link only, with a transform transition", () => {
+    mockQueries({});
+    setupMotion("/");
+    const selected = ruleFor(screen.getByRole("link", { name: "Home" }), "::before");
+    const other = ruleFor(screen.getByRole("link", { name: "Research" }), "::before");
+    expect(selected).toContain("scaleX(1)");
+    expect(selected).toContain("transform 200ms");
+    expect(other).toContain("scaleX(0)");
+  });
+
+  it("does not animate the indicator under reduced motion", () => {
+    mockQueries({ reduce: true });
+    setupMotion("/");
+    expect(ruleFor(screen.getByRole("link", { name: "Home" }), "::before")).toMatch(/transition:\s*none/);
+  });
+
+  it("keeps aria-current and the link set unchanged", () => {
+    mockQueries({});
+    setupMotion("/");
+    expect(screen.getByRole("link", { name: "Home" })).toHaveAttribute("aria-current", "page");
+    expect(screen.getAllByRole("link").map((l) => l.textContent)).toContain("Research");
+  });
+
+  it("opens the drawer with the theme enter duration, and closes it when a link is activated", async () => {
+    mockQueries({ mobile: true });
+    setupMotion();
+    await userEvent.click(screen.getByRole("button", { name: /open navigation menu/i }));
+    const paper = await waitFor(() => {
+      const el = document.querySelector(".MuiDrawer-paper") as HTMLElement | null;
+      if (!el) throw new Error("drawer not open");
+      return el;
+    });
+    expect(paper.style.transition).toContain(`${theme.transitions.duration.enteringScreen}ms`);
+    await userEvent.click(within(paper).getByRole("link", { name: "Plants" }));
+    await waitFor(() => expect(document.querySelector(".MuiDrawer-paper")).toBeNull());
+  });
+
+  it("opens the drawer with no transition under reduced motion", async () => {
+    mockQueries({ mobile: true, reduce: true });
+    setupMotion();
+    await userEvent.click(screen.getByRole("button", { name: /open navigation menu/i }));
+    const paper = await waitFor(() => {
+      const el = document.querySelector(".MuiDrawer-paper") as HTMLElement | null;
+      if (!el) throw new Error("drawer not open");
+      return el;
+    });
+    expect(paper.style.transition).toContain("0ms");
+    expect(paper.style.transition).not.toContain("225ms");
+  });
+
+  it("keeps every duration within the limits in the requirements", () => {
+    const d = theme.transitions.duration;
+    expect(d.shorter).toBeLessThanOrEqual(250); // link hover
+    expect(d.shorter).toBeLessThanOrEqual(200); // dropdown
+    expect(d.enteringScreen).toBeLessThanOrEqual(300); // drawer
+    expect(d.leavingScreen).toBeLessThanOrEqual(300);
   });
 });

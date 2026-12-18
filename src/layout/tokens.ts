@@ -12,3 +12,14 @@ export const LAYOUT = {
 export const SPACING = {
   card: { gap: 3.75, padding: 3, compactGap: 3, compactPadding: 2 },
 } as const;
+/** Motion numbers (px). Durations come from theme.transitions, not from here. */
+export const MOTION = {
+  /** Vertical offset the page slides from (Requirement 2.2: at most 16). */
+  pageShiftPx: 16,
+  /** Dropdown slide offset. */
+  menuShiftPx: 8,
+  /** Back button height; not taller than the shortest title-bar heading row (Requirement 8.3). */
+  backButtonHeightPx: 28,
+  /** Tap target height below md (Requirement 3.5). */
+  tapTargetPx: 44,
+} as const;

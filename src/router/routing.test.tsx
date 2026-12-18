@@ -10,20 +10,8 @@ import { theme } from '../theme/theme';
 
 afterEach(cleanup);
 
-// jsdom's AbortSignal is not accepted by Node's native Request, which the router builds on every
-// client-side navigation. Drop the signal from Request init so navigation works under jsdom.
-const NativeRequest = globalThis.Request;
-class JsdomSafeRequest extends NativeRequest {
-  constructor(input: RequestInfo | URL, init?: RequestInit) {
-    if (init && 'signal' in init) {
-      const { signal: _signal, ...rest } = init;
-      super(input, rest);
-    } else {
-      super(input, init);
-    }
-  }
-}
-globalThis.Request = JsdomSafeRequest as typeof Request;
+// Installs the jsdom-safe Request shim (see the helper) so client-side navigation works under jsdom.
+import '../__tests__/helpers/router';
 
 const pagePaths = [
   '/',

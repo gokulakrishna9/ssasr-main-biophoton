@@ -7,7 +7,9 @@ import Container from '@mui/material/Container';
 import type { ContactInfo, NavItem, RelatedSite } from '../data/types';
 import { backdropSx, stageSx } from '../layout';
 import { isPastStickyThreshold } from '../utils/scrollThreshold';
+import BackButton, { isFloatingBackPath } from './BackButton';
 import BackToTop from './BackToTop';
+import PageTransition from './PageTransition';
 import SiteFooter from './SiteFooter';
 import SiteHeader from './SiteHeader';
 
@@ -87,9 +89,12 @@ export default function PageLayout({ navItems, contact, relatedSites, title }: P
     <Box sx={backdropSx}>
       <Box data-stage sx={stageSx}>
         <SiteHeader navItems={navItems} currentPath={pathname} title={title} />
-        <Box component="main" sx={{ flexGrow: 1, width: '100%', boxSizing: 'border-box' }}>
+        <Box component="main" sx={{ flexGrow: 1, width: '100%', boxSizing: 'border-box', position: 'relative' }}>
+          {isFloatingBackPath(pathname) && <BackButton placement="floating" />}
           <PageErrorBoundary resetKey={pathname}>
-            <Outlet />
+            <PageTransition>
+              <Outlet />
+            </PageTransition>
           </PageErrorBoundary>
         </Box>
         <SiteFooter contact={contact} relatedSites={relatedSites} sx={{ mt: 'auto' }} />

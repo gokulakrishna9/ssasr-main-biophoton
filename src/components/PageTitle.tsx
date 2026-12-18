@@ -6,6 +6,7 @@ import Typography from '@mui/material/Typography';
 import { Link as RouterLink } from 'react-router-dom';
 import { mergeSx } from '../layout/sx';
 import type { WithSx } from '../layout/types';
+import BackButton from './BackButton';
 
 export interface Breadcrumb {
   label: string;
@@ -23,9 +24,15 @@ export default function PageTitle({ title, breadcrumbs, sx }: PageTitleProps) {
   return (
     <Box component="section" data-card-exempt="title bar" sx={mergeSx({ bgcolor: 'primary.main', color: 'common.white', pt: '18px', pb: '15px' }, sx)}>
       <PageContainer>
-        <Typography variant="h1" sx={{ fontSize: { xs: '1.5rem', md: '1.875rem' }, m: 0, color: 'common.white' }}>
-          {title}
-        </Typography>
+        <Box sx={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: { xs: 1, sm: 2 } }}>
+          <Typography
+            variant="h1"
+            sx={{ fontSize: { xs: '1.5rem', md: '1.875rem' }, m: 0, color: 'common.white', flex: 1, minWidth: 0 }}
+          >
+            {title}
+          </Typography>
+          <BackButton />
+        </Box>
         <Breadcrumbs aria-label="breadcrumb" sx={{ ...crumbStyle, '& .MuiBreadcrumbs-separator': { color: 'common.white' } }}>
           {crumbs.map((c, i) =>
             c.path && i < crumbs.length - 1 ? (

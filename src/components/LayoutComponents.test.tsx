@@ -1,5 +1,5 @@
-import { render, screen } from '@testing-library/react';
-import { MemoryRouter, Route, Routes, Link } from 'react-router-dom';
+import { fireEvent, render, screen } from '@testing-library/react';
+import { MemoryRouter, Route, Routes, Link, useNavigate } from 'react-router-dom';
 import userEvent from '@testing-library/user-event';
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import SiteFooter from './SiteFooter';
@@ -109,6 +109,46 @@ describe('PageLayout', () => {
     }
   });
 
+  it('wraps only the routed content in the page transition, not the header, footer or back-to-top', () => {
+    const original = Object.getOwnPropertyDescriptor(window, 'scrollY');
+    Object.defineProperty(window, 'scrollY', { configurable: true, value: 5000 });
+    try {
+      const { container } = renderLayout(<p>page body</p>);
+      const transition = container.querySelector('[data-page-transition]') as HTMLElement;
+      expect(transition).not.toBeNull();
+      expect(transition).toContainElement(screen.getByText('page body'));
+      expect(transition.closest('main')).not.toBeNull();
+      expect(transition).not.toContainElement(container.querySelector('header') as HTMLElement);
+      expect(transition).not.toContainElement(container.querySelector('footer') as HTMLElement);
+      expect(transition).not.toContainElement(screen.getByRole('button', { name: 'Back to top' }));
+    } finally {
+      if (original) Object.defineProperty(window, 'scrollY', original);
+      else delete (window as unknown as Record<string, unknown>).scrollY;
+    }
+  });
+  it('shows the error alert unanimated and recovers on the next route change', async () => {
+    const spy = vi.spyOn(console, 'error').mockImplementation(() => {});
+    function Boom(): never {
+      throw new Error('boom');
+    }
+    render(
+      <MemoryRouter initialEntries={['/boom']}>
+        <Routes>
+          <Route element={<PageLayout navItems={navItems} contact={contact} relatedSites={sites} title="SSASR" />}>
+            <Route path="boom" element={<Boom />} />
+            <Route path="ok" element={<p>ok page</p>} />
+          </Route>
+        </Routes>
+        <Link to="/ok">to-ok</Link>
+      </MemoryRouter>,
+    );
+    const alert = screen.getByRole('alert');
+    expect(alert.closest('[data-page-transition]')).toBeNull();
+    await userEvent.click(screen.getByText('to-ok'));
+    expect(screen.queryByRole('alert')).toBeNull();
+    expect(screen.getByText('ok page').closest('[data-page-transition]')).not.toBeNull();
+    spy.mockRestore();
+  });
   it('shows a fallback message when page content throws, keeping header and footer', () => {
     const spy = vi.spyOn(console, 'error').mockImplementation(() => {});
     function Boom(): never {
@@ -122,6 +162,10 @@ describe('PageLayout', () => {
   });
 });
 
+function BackLink() {
+  const navigate = useNavigate();
+  return <button onClick={() => navigate(-1)}>back</button>;
+}
 describe('ScrollToTop', () => {
   let scrollSpy: ReturnType<typeof vi.fn>;
   beforeEach(() => {
@@ -138,9 +182,41 @@ describe('ScrollToTop', () => {
       </MemoryRouter>,
     );
     expect(scrollSpy).toHaveBeenCalledTimes(1);
-    expect(scrollSpy).toHaveBeenLastCalledWith(0, 0);
+    expect(scrollSpy).toHaveBeenLastCalledWith({ top: 0, left: 0, behavior: 'instant' });
     await userEvent.click(screen.getByText('go'));
     expect(scrollSpy).toHaveBeenCalledTimes(2);
+    expect(scrollSpy).toHaveBeenLastCalledWith({ top: 0, left: 0, behavior: 'instant' });
+  });
+
+  it('restores the saved position when going back, and 0 when none was saved', async () => {
+    Object.defineProperty(window, 'scrollY', { configurable: true, writable: true, value: 0 });
+    render(
+      <MemoryRouter initialEntries={['/a']}>
+        <ScrollToTop />
+        <Link to="/b">go-b</Link>
+        <Link to="/c">go-c</Link>
+        <BackLink />
+      </MemoryRouter>,
+    );
+    // The user scrolls page A to 400, then moves to B (new page: top).
+    (window as unknown as { scrollY: number }).scrollY = 400;
+    fireEvent.scroll(window);
+    await userEvent.click(screen.getByText('go-b'));
+    expect(scrollSpy).toHaveBeenLastCalledWith({ top: 0, left: 0, behavior: 'instant' });
+    // Back to A (POP): the saved 400 is restored.
+    await userEvent.click(screen.getByText('back'));
+    expect(scrollSpy).toHaveBeenLastCalledWith({ top: 400, left: 0, behavior: 'instant' });
+  });
+
+  it('scrolls to 0 on POP when the entry has no saved position', async () => {
+    render(
+      <MemoryRouter initialEntries={['/a', '/b', '/c']} initialIndex={2}>
+        <ScrollToTop />
+        <BackLink />
+      </MemoryRouter>,
+    );
+    await userEvent.click(screen.getByText('back'));
+    expect(scrollSpy).toHaveBeenLastCalledWith({ top: 0, left: 0, behavior: 'instant' });
   });
 });
 

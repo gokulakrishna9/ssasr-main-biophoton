@@ -85,10 +85,12 @@
     "class": "C"
   },
   "/biophoton/technology/ai-computational": {
-    "class": "C"
+    "class": "C",
+    "backButtonWrap": "Title fills the 343px row at 375px; the arrow-only Back button wraps it to one more line (+30px) on phones. Accepted by the owner (ssasr-page-transitions task 11.1); to be revisited."
   },
   "/biophoton/facilities/upe-facility": {
-    "class": "E"
+    "class": "E",
+    "backButtonWrap": "Title fills the 343px row at 375px; the arrow-only Back button wraps it to one more line (+30px) on phones. Accepted by the owner (ssasr-page-transitions task 11.1); to be revisited."
   },
   "/biophoton/facilities/imaging": {
     "class": "C"
